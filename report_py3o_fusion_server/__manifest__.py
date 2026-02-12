@@ -3,7 +3,7 @@
 {
     "name": "Py3o Report Engine - Fusion server support",
     "summary": "Let the fusion server handle format conversion.",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Reporting",
     "license": "AGPL-3",
     "author": "XCG Consulting,ACSONE SA/NV,Akretion,Odoo Community Association (OCA)",
