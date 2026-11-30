@@ -3,12 +3,10 @@
 
 import logging
 import re
-from datetime import datetime
 
 from dateutil.relativedelta import relativedelta
 
 from odoo import api, fields, models
-from odoo.tools import DEFAULT_SERVER_DATETIME_FORMAT as DATETIME_FORMAT
 from odoo.tools.safe_eval import datetime as safe_eval_datetime
 from odoo.tools.safe_eval import safe_eval
 
@@ -195,9 +193,7 @@ class KPI(models.Model):
                 delta = relativedelta(months=obj.periodicity)
             else:
                 delta = relativedelta()
-            new_date = datetime.now() + delta
-
-            obj.next_execution_date = new_date.strftime(DATETIME_FORMAT)
+            obj.next_execution_date = fields.Datetime.now() + delta
 
         return True
 
@@ -206,12 +202,12 @@ class KPI(models.Model):
     def update_kpi_value(self):
         filters = [
             "&",
-            "|",
             ("active", "=", True),
+            "|",
             (
                 "next_execution_date",
                 "<=",
-                datetime.now().strftime(DATETIME_FORMAT),
+                fields.Datetime.now(),
             ),
             ("next_execution_date", "=", False),
         ]
@@ -220,11 +216,12 @@ class KPI(models.Model):
         obj_ids = self.search(filters)
         res = None
 
-        try:
-            for obj in obj_ids:
+        for obj in obj_ids:
+            try:
                 obj.compute_kpi_value()
                 obj.update_next_execution_date()
-        except Exception:
-            _logger.exception("Failed updating KPI values")
+            except Exception:
+                _logger.exception("Failed updating KPI value: %s", obj.name)
 
+        return res
         return res
