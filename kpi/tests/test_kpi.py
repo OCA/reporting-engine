@@ -312,7 +312,9 @@ class TestKPI(TransactionCase):
     def test_update_kpi_value_failure_does_not_abort_batch(self):
         failing = self._create_kpi(name="Failing KPI", kpi_code="1 / 0")
         good = self._create_kpi(name="Good KPI", kpi_code="3.0")
-        self.env["kpi"].update_kpi_value()
+        # Silence the expected error log so checklog-odoo does not flag it.
+        with mock.patch("odoo.addons.kpi.models.kpi._logger"):
+            self.env["kpi"].update_kpi_value()
         self.assertEqual(len(good.history_ids), 1)
         self.assertEqual(len(failing.history_ids), 0)
 
