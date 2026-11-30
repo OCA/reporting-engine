@@ -224,4 +224,3 @@ class KPI(models.Model):
                 _logger.exception("Failed updating KPI value: %s", obj.name)
 
         return res
-        return res
