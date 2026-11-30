@@ -59,9 +59,12 @@ class Report(models.Model):
         return company or self.env.company
 
     def _render_qweb_pdf(self, report_ref, res_ids=None, data=None):
+        report = self
         if not self.env.context.get("res_ids"):
-            self = self.with_context(res_ids=res_ids)
-        return super()._render_qweb_pdf(report_ref, res_ids=res_ids, data=data)
+            report = self.with_context(res_ids=res_ids)
+        return super(Report, report)._render_qweb_pdf(
+            report_ref, res_ids=res_ids, data=data
+        )
 
     @staticmethod
     def pdf_has_usable_pages(numpages):
@@ -110,10 +113,10 @@ class Report(models.Model):
                 self.pdf_watermark_expression
                 or report_sudo.pdf_watermark_expression
                 or "None",
-                dict(
-                    env=self.env,
-                    docs=self.env[self.model or report_sudo.model].browse(docids),
-                ),
+                {
+                    "env": self.env,
+                    "docs": self.env[self.model or report_sudo.model].browse(docids),
+                },
             )
             if watermark:
                 watermark = b64decode(watermark)
@@ -138,8 +141,8 @@ class Report(models.Model):
                     resolution = resolution[0]
                 image.save(pdf_buffer, "pdf", resolution=resolution)
                 pdf_watermark = PdfReader(pdf_buffer)
-            except Exception as e:
-                logger.exception("Failed to load watermark", e)
+            except Exception:
+                logger.exception("Failed to load watermark")
 
         if not pdf_watermark:
             logger.error("No usable watermark found, got %s...", watermark[:100])
