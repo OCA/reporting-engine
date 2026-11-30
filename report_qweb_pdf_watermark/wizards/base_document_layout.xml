@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="view_base_document_layout" model="ir.ui.view">
+        <field name="model">base.document.layout</field>
+        <field name="inherit_id" ref="web.view_base_document_layout" />
+        <field name="arch" type="xml">
+            <!-- Odoo 20 removed the layout background, keep the watermark with
+                 the other branding settings, after the logo. The pdf_viewer
+                 widget cannot preview a value on this unsaved wizard record. -->
+            <xpath expr="//field[@name='logo']" position="after">
+                <field name="pdf_watermark" widget="binary" />
+                <div role="alert" class="alert alert-info" colspan="2">
+                    The company watermark is only applied to reports that have
+                    "Use Company Watermark" enabled in their PDF Watermark setting.
+                    <span invisible="not pdf_watermark">
+                        The watermark is not reflected in the preview to the right:
+                        print a report to see it in the generated PDF.
+                    </span>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -7,3 +7,6 @@
 - Sander Lienaerts \<<sander.lienaerts@codeforward.nl>\>
 - Anjeel Haria
 - Antonio Ruban \<<antonodavid8@gmail.com>\>
+- Dennis Sluijk \<<d.sluijk@onestein.nl>\>
+- [Heliconia Solutions Pvt. Ltd.](https://www.heliconia.io)
+  - Bhavesh Heliconia
