@@ -34,6 +34,33 @@ msgid "Companies"
 msgstr "Şirketler"
 
 #. module: report_qweb_pdf_watermark
+#: model:ir.model,name:report_qweb_pdf_watermark.model_base_document_layout
+msgid "Company Document Layout"
+msgstr ""
+
+#. module: report_qweb_pdf_watermark
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_base_document_layout__display_name
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_res_company__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: report_qweb_pdf_watermark
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_base_document_layout__id
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_res_company__id
+msgid "ID"
+msgstr ""
+
+#. module: report_qweb_pdf_watermark
+#: model_terms:ir.ui.view,arch_db:report_qweb_pdf_watermark.view_base_document_layout
+msgid ""
+"Note that the watermark is not reflected in the preview to the right.\n"
+"                    Use the <b>Preview Document</b> button to see the "
+"watermark in the generated PDF."
+msgstr ""
+
+#. module: report_qweb_pdf_watermark
 #: model:ir.model,name:report_qweb_pdf_watermark.model_ir_actions_report
 msgid "Report Action"
 msgstr "Rapor Eylemi"
@@ -64,20 +91,19 @@ msgid "Use the pdf watermark defined globally in the company settings."
 msgstr "Şirket ayarlarında global olarak tanımlanan pdf filigranını kullanın."
 
 #. module: report_qweb_pdf_watermark
+#: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_base_document_layout__pdf_watermark
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__pdf_watermark
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_res_company__pdf_watermark
 msgid "Watermark"
 msgstr "Filigran"
 
 #. module: report_qweb_pdf_watermark
-#: model:ir.actions.report,name:report_qweb_pdf_watermark.demo_report
-msgid "Watermark Demo report"
-msgstr "Filigran Demo raporu"
-
-#. module: report_qweb_pdf_watermark
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__pdf_watermark_expression
 msgid "Watermark expression"
 msgstr "Filigran ifadesi"
+
+#~ msgid "Watermark Demo report"
+#~ msgstr "Filigran Demo raporu"
 
 #~ msgid "ir.actions.report"
 #~ msgstr "ir.actions.report"
