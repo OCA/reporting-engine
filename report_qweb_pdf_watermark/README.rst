@@ -146,6 +146,8 @@ Contributors
 - Sander Lienaerts <sander.lienaerts@codeforward.nl>
 - Anjeel Haria
 - Antonio Ruban <antonodavid8@gmail.com>
+- Hugo Martínez <hugo.martinez@netkia.es>
+- Dennis Sluijk <d.sluijk@onestein.nl>
 
 Maintainers
 -----------
