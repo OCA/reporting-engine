@@ -9,6 +9,8 @@ from odoo import Command, api, fields, models
 from odoo.fields import Domain
 from odoo.tools.safe_eval import safe_eval
 
+from odoo.addons.mail.models.mail_render_mixin import BYPASS_RESTRICTED_RENDERING
+
 
 class CommentTemplate(models.AbstractModel):
     _name = "comment.template"
@@ -58,7 +60,19 @@ class CommentTemplate(models.AbstractModel):
 
     def render_comment(self, comment, engine=False, add_context=None, options=None):
         self.ensure_one()
-        comment_texts = self.env["mail.render.mixin"]._render_template(
+        renderer = self.env["mail.render.mixin"]
+        if (
+            isinstance(comment, models.BaseModel)
+            and comment._name == "base.comment.template"
+        ):
+            # The text of a comment template can only hold dynamic expressions
+            # saved by a template editor (see base.comment.template), so any
+            # user printing the document may render it, like a mail template
+            # sent from a composer.
+            renderer = renderer.with_context(
+                bypass_restricted_rendering=BYPASS_RESTRICTED_RENDERING
+            )
+        comment_texts = renderer._render_template(
             template_src=comment.text,
             model=self._name,
             res_ids=[self.id],

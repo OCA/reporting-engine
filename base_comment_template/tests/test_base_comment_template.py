@@ -3,9 +3,9 @@
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
 from odoo import Command
-from odoo.exceptions import ValidationError
+from odoo.exceptions import AccessError, ValidationError
 from odoo.orm.model_classes import add_to_registry
-from odoo.tests import common
+from odoo.tests import common, new_test_user
 from odoo.tools.misc import mute_logger
 
 
@@ -215,3 +215,42 @@ class TestCommentTemplate(common.TransactionCase):
         self.assertTrue(
             "base_comment_template_ids" in self.env["res.partner"]._commercial_fields()
         )
+
+    def _restricted_user(self):
+        self.env["ir.model.access"].create(
+            {
+                "name": "test.res.users reader",
+                "model_id": self.test_user_obj.id,
+                "group_id": self.env.ref("base.group_user").id,
+                "perm_read": True,
+            }
+        )
+        # "Restrict template rendering" setting: users are not all editors.
+        editor = self.env.ref("mail.group_mail_template_editor")
+        self.env.ref("base.group_user").implied_ids -= editor
+        return new_test_user(
+            self.env,
+            login="comment_template_reader",
+            groups="base.group_user,base.group_no_one",
+        )
+
+    def test_render_comment_sensible_placeholder_without_editor_group(self):
+        """A user who is not a template editor can print a document whose
+        comment template holds dynamic expressions saved by an editor."""
+        self.before_template_id.text = "Hello {{ object.name.upper() }}"
+        record = self.user.with_user(self._restricted_user())
+        self.assertEqual(
+            record.render_comment(self.before_template_id),
+            "Hello TEST USER",
+        )
+
+    def test_write_sensible_placeholder_without_editor_group(self):
+        """Saving a dynamic expression stays reserved to template editors."""
+        template = self.env["base.comment.template"].create(
+            {"name": "Shared", "text": "Hello", "models": self.test_user_obj.model}
+        )
+        template = template.with_user(self._restricted_user())
+        with self.assertRaises(AccessError):
+            template.text = "Hello {{ object.name.upper() }}"
+        template.text = "Hello {{ object.name }}"
+        self.assertEqual(template.text, "Hello {{ object.name }}")

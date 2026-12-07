@@ -362,3 +362,13 @@ msgstr ""
 
 #~ msgid "Last Modified on"
 #~ msgstr "Ultima actualizare în"
+
+#. module: base_comment_template
+#. odoo-python
+#: code:addons/base_comment_template/models/base_comment_template.py:0
+msgid ""
+"Only members of %(group_name)s group are allowed to write comment templates "
+"containing sensible placeholders"
+msgstr ""
+"Doar membrii grupului %(group_name)s pot salva șabloane de comentarii care "
+"conțin marcatori sensibili"

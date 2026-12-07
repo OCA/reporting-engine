@@ -4,7 +4,7 @@
 # Copyright 2021-2022 Tecnativa - Víctor Martínez
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 from odoo import Command, api, fields, models
-from odoo.exceptions import ValidationError
+from odoo.exceptions import AccessError, ValidationError
 
 
 class BaseCommentTemplate(models.Model):
@@ -103,6 +103,46 @@ class BaseCommentTemplate(models.Model):
             if item.models:
                 models = self._get_ir_model_items(item.models.split(","))
             item.model_ids = [Command.set(models.ids)]
+
+    @api.model_create_multi
+    def create(self, vals_list):
+        records = super().create(vals_list)
+        records._check_text_rendering()
+        return records
+
+    def write(self, vals):
+        res = super().write(vals)
+        if "text" in vals or "engine" in vals:
+            self._check_text_rendering()
+        return res
+
+    def _check_text_rendering(self):
+        """Only template editors may save dynamic expressions: the text is
+        rendered without restriction for every user printing a document.
+        Not a constraint: constraints run as superuser."""
+        renderer = self.env["mail.render.mixin"]
+        if not renderer._is_restricted():
+            return
+        for item in self:
+            model = (item.models or "res.partner").split(",")[0]
+            if item.engine == "inline_template":
+                unsafe = renderer._has_unsafe_expression_template_inline_template(
+                    item.text, model
+                )
+            elif item.engine == "qweb":
+                unsafe = renderer._has_unsafe_expression_template_qweb(item.text, model)
+            else:
+                # qweb_view renders a view, which only administrators edit.
+                unsafe = False
+            if unsafe:
+                group = self.env.ref("mail.group_mail_template_editor")
+                raise AccessError(
+                    self.env._(
+                        "Only members of %(group_name)s group are allowed to "
+                        "write comment templates containing sensible placeholders",
+                        group_name=group.name,
+                    )
+                )
 
     @api.constrains("models")
     def check_models(self):
