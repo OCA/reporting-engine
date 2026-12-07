@@ -1,11 +1,12 @@
 [project]
 name = "odoo-addons-oca-reporting-engine"
-version = "20.0.20261126.0"
+version = "20.0.20261207.0"
 dependencies = [
     "odoo-addon-report_qweb_element_page_visibility==20.0.*",
     "odoo-addon-report_qweb_parameter==20.0.*",
     "odoo-addon-report_xlsx==20.0.*",
     "odoo-addon-report_xlsx_helper==20.0.*",
+    "odoo-addon-sql_request_abstract==20.0.*",
 ]
 classifiers=[
     "Programming Language :: Python",
