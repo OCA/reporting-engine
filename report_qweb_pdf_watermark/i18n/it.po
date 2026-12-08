@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 9.0c\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-01-10 03:40+0000\n"
-"PO-Revision-Date: 2026-12-02 16:46+0000\n"
+"PO-Revision-Date: 2026-12-08 11:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -38,21 +38,21 @@ msgstr "Aziende"
 #. module: report_qweb_pdf_watermark
 #: model:ir.model,name:report_qweb_pdf_watermark.model_base_document_layout
 msgid "Company Document Layout"
-msgstr ""
+msgstr "Schema documento azienda"
 
 #. module: report_qweb_pdf_watermark
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_base_document_layout__display_name
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__display_name
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_res_company__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nome visualizzato"
 
 #. module: report_qweb_pdf_watermark
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_base_document_layout__id
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_ir_actions_report__id
 #: model:ir.model.fields,field_description:report_qweb_pdf_watermark.field_res_company__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: report_qweb_pdf_watermark
 #: model_terms:ir.ui.view,arch_db:report_qweb_pdf_watermark.view_base_document_layout
@@ -61,6 +61,9 @@ msgid ""
 "                    Use the <b>Preview Document</b> button to see the "
 "watermark in the generated PDF."
 msgstr ""
+"Si noti che la filigrana non è visibile nell'anteprima a destra.\n"
+"                    Utilizzare il pulsante <b>Anteprima documento</b> per "
+"visualizzare la filigrana nel PDF generato."
 
 #. module: report_qweb_pdf_watermark
 #: model:ir.model,name:report_qweb_pdf_watermark.model_ir_actions_report
