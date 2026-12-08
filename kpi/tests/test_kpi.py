@@ -2,6 +2,9 @@
 
 from unittest import mock
 
+from dateutil.relativedelta import relativedelta
+
+from odoo import fields
 from odoo.exceptions import ValidationError
 from odoo.tests.common import TransactionCase
 
@@ -291,6 +294,29 @@ class TestKPI(TransactionCase):
         self.assertEqual(len(kpi.history_ids), 1)
         self.assertEqual(kpi.value, 3.0)
         self.assertTrue(kpi.next_execution_date)
+
+    def test_update_kpi_value_reschedules(self):
+        kpi = self._create_kpi(kpi_code="3.0", active=True)
+        self.env["kpi"].update_kpi_value()
+        self.assertEqual(len(kpi.history_ids), 1)
+        self.assertTrue(kpi.next_execution_date)
+        # Not due yet: a second run must not compute again.
+        self.env["kpi"].update_kpi_value()
+        self.assertEqual(len(kpi.history_ids), 1)
+        # Due again: the scheduler must pick the KPI back up. The previous
+        # domain only matched KPIs that had never been scheduled.
+        kpi.next_execution_date = fields.Datetime.now() - relativedelta(hours=1)
+        self.env["kpi"].update_kpi_value()
+        self.assertEqual(len(kpi.history_ids), 2)
+
+    def test_update_kpi_value_failure_does_not_abort_batch(self):
+        failing = self._create_kpi(name="Failing KPI", kpi_code="1 / 0")
+        good = self._create_kpi(name="Good KPI", kpi_code="3.0")
+        # Silence the expected error log so checklog-odoo does not flag it.
+        with mock.patch("odoo.addons.kpi.models.kpi._logger"):
+            self.env["kpi"].update_kpi_value()
+        self.assertEqual(len(good.history_ids), 1)
+        self.assertEqual(len(failing.history_ids), 0)
 
     def test_kpi_external_with_mock(self):
         dbsource = self.env["base.external.dbsource"].create(
