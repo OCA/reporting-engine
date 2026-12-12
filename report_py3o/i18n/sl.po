@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-16 08:52+0000\n"
-"PO-Revision-Date: 2026-10-10 11:46+0000\n"
+"PO-Revision-Date: 2026-12-12 16:46+0000\n"
 "Last-Translator: Matjaz Mozetic <matjaz@luxim.si>\n"
 "Language-Team: Slovenian (https://www.transifex.com/oca/teams/23907/sl/)\n"
 "Language: sl\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_py3o
 #. odoo-python
@@ -280,13 +280,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
 msgid "The py3o conversion command could not be executed: %s"
-msgstr ""
+msgstr "Ukaza za pretvorbo py3o ni bilo mogoče izvesti: %s"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
 msgid "The report could not be generated. Please contact your administrator."
-msgstr ""
+msgstr "Poročila ni bilo mogoče ustvariti. Obrnite se na svojega skrbnika."
 
 #. module: report_py3o
 #. odoo-python
@@ -295,6 +295,8 @@ msgid ""
 "The report could not be generated. The template may contain unsupported "
 "content. Please contact your administrator."
 msgstr ""
+"Poročila ni bilo mogoče ustvariti. Predloga morda vsebuje vsebino, ki ni "
+"podprta. Obrnite se na svojega skrbnika."
 
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__report_type
