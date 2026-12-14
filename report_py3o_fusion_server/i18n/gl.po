@@ -9,114 +9,139 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-16 08:52+0000\n"
-"PO-Revision-Date: 2018-01-16 08:52+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2018\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__1200
+#, fuzzy
 msgid "1200 DPI"
-msgstr ""
+msgstr "1200 DPI"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__150
+#, fuzzy
 msgid "150 DPI"
-msgstr ""
+msgstr "150 DPI"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__300
+#, fuzzy
 msgid "300 DPI"
-msgstr ""
+msgstr "300 DPI"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__600
+#, fuzzy
 msgid "600 DPI"
-msgstr ""
+msgstr "600 DPI"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__75
+#, fuzzy
 msgid "75 DPI"
-msgstr ""
+msgstr "75 DPI"
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/ir_actions_report.py:0
+#, fuzzy
 msgid ""
 "A fusion server or a libreoffice runtime are required to genereate the py3o "
 "report '%s'. If the libreofficeruntime is already installed and is not found "
 "by Odoo, you can provide the full path to the runtime by setting the key "
 "'py3o.conversion_command' into the configuration parameters."
 msgstr ""
+"Requírese un servidor Fusión ou un tempo de execución de LibreOffice para "
+"xerar o informe py3o '%s'. Se o tempo de execución de libreoffice xa está "
+"instalado e Odoo non o atopa, pode fornecer a ruta completa ao tempo de "
+"execución configurando a clave 'py3o.conversion_command' nos parámetros de "
+"configuración."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_server__is_active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__open_bookmark_levels__-1
+#, fuzzy
 msgid "All Levels"
-msgstr ""
+msgstr "Todos os niveis"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__pdf_form_allow_duplicate
+#, fuzzy
 msgid "Allow Duplicate Field Names"
-msgstr ""
+msgstr "Permitir nomes de campo duplicados"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__changes__4
+#, fuzzy
 msgid "Any Except Extracting Pages"
-msgstr ""
+msgstr "Calquera agás extraer páxinas"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__pdfa
+#, fuzzy
 msgid "Archive PDF/A-1a (ISO 19005-1)"
-msgstr ""
+msgstr "Arquivo PDF/A-1a (ISO 19005-1)"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Bookmarks"
-msgstr ""
+msgstr "Marcadores"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__initial_view__1
+#, fuzzy
 msgid "Bookmarks and Page"
-msgstr ""
+msgstr "Marcadores e páxina"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__center_window
+#, fuzzy
 msgid "Center Window on Screen"
-msgstr ""
+msgstr "Centrar a xanela na pantalla"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__changes
+#, fuzzy
 msgid "Changes"
-msgstr ""
+msgstr "Cambios"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__changes__3
+#, fuzzy
 msgid "Commenting, Filling in Form Fields"
-msgstr ""
+msgstr "Comentar, cubrir os campos do formulario"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__page_layout__2
+#, fuzzy
 msgid "Continuous"
-msgstr ""
+msgstr "Continuo"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__page_layout__3
+#, fuzzy
 msgid "Continuous Facing"
-msgstr ""
+msgstr "Revestimento continuo"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__convert_doc_ref_to_pdf_target
+#, fuzzy
 msgid "Convert Document References to PDF Targets"
-msgstr ""
+msgstr "Converter as referencias de documentos en destinos PDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__pdf_form
@@ -139,163 +164,194 @@ msgstr "Creado en"
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__cross_doc_link_action
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Cross-document Links"
-msgstr ""
+msgstr "Ligazóns entre documentos"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__cross_doc_link_action__0
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__magnification__0
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__page_layout__0
+#, fuzzy
 msgid "Default"
-msgstr ""
+msgstr "Predeterminado"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model,name:report_py3o_fusion_server.model_py3o_pdf_options
+#, fuzzy
 msgid "Define PDF export options for Libreoffice"
-msgstr ""
+msgstr "Definir as opcións de exportación PDF para LibreOffice"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_reduce_resolution__none
+#, fuzzy
 msgid "Disable"
-msgstr ""
+msgstr "Desactivar"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__display_document_title
+#, fuzzy
 msgid "Display Document Title"
-msgstr ""
+msgstr "Mostrar o título do documento"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__display_name
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_server__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__document_password
+#, fuzzy
 msgid "Document Password"
-msgstr ""
+msgstr "Contrasinal do documento"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__content_copying_allowed
+#, fuzzy
 msgid "Enable Copying of Content"
-msgstr ""
+msgstr "Permitir a copia de contido"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__text_access_accessibility_tools_allowed
+#, fuzzy
 msgid "Enable Text Access for Accessibility Tools"
-msgstr ""
+msgstr "Activar o acceso de texto para ferramentas de accesibilidade"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__encrypt
+#, fuzzy
 msgid "Encrypt"
-msgstr ""
+msgstr "Cifrar"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_py3o_pdf_options__image_jpeg_quality
+#, fuzzy
 msgid "Enter a percentage between 0 and 100."
-msgstr ""
+msgstr "Introduza unha porcentaxe entre 0 e 100."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_hidden_slides
+#, fuzzy
 msgid "Export Automatically Insered Blank Pages"
-msgstr ""
+msgstr "Exportar as páxinas en branco inseridas automaticamente"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_bookmarks
+#, fuzzy
 msgid "Export Bookmarks"
-msgstr ""
+msgstr "Exportar marcadores"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_bookmarks_named_dest
+#, fuzzy
 msgid "Export Bookmarks as Named Destinations"
-msgstr ""
+msgstr "Exportar marcadores como destinos nomeados"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_comments
+#, fuzzy
 msgid "Export Comments"
-msgstr ""
+msgstr "Exportar comentarios"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_placeholders
+#, fuzzy
 msgid "Export Placeholders"
-msgstr ""
+msgstr "Exportar marcadores de posición"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__export_filesystem_urls
+#, fuzzy
 msgid "Export URLs Relative to Filesystem"
-msgstr ""
+msgstr "Exportar URL relativas ao sistema de ficheiros"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__pdf_form_format__0
+#, fuzzy
 msgid "FDF"
-msgstr ""
+msgstr "FDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__changes__2
+#, fuzzy
 msgid "Filling in Form Fields"
-msgstr ""
+msgstr "Encher os campos do formulario"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__magnification__3
+#, fuzzy
 msgid "Fit Visible"
-msgstr ""
+msgstr "Axuste visible"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__magnification__2
+#, fuzzy
 msgid "Fit Width"
-msgstr ""
+msgstr "Axuste ao ancho"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__magnification__1
+#, fuzzy
 msgid "Fit in Window"
-msgstr ""
+msgstr "Axuste á xanela"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_ir_actions_report__py3o_server_id
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_report_pdf_form__py3o_server_id
+#, fuzzy
 msgid "Fusion Server"
-msgstr ""
+msgstr "Servidor de fusión"
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/py3o_report.py:0
+#, fuzzy
 msgid "Fusion server error %s"
-msgstr ""
+msgstr "Erro do servidor de fusión %s"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "General"
-msgstr ""
+msgstr "Xeral"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Give a name to the set of PDF export options"
-msgstr ""
+msgstr "Darlle un nome ao conxunto de opcións de exportación a PDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__pdf_form_format__2
+#, fuzzy
 msgid "HTML"
-msgstr ""
+msgstr "HTML"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__hide_menubar
+#, fuzzy
 msgid "Hide Menubar"
-msgstr ""
+msgstr "Ocultar a barra de menús"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__hide_toolbar
+#, fuzzy
 msgid "Hide Toolbar"
-msgstr ""
+msgstr "Ocultar a barra de ferramentas"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__hide_window_controls
+#, fuzzy
 msgid "Hide Windows Controls"
-msgstr ""
+msgstr "Ocultar os controis de Windows"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__printing__2
+#, fuzzy
 msgid "High Resolution"
-msgstr ""
+msgstr "Alta resolución"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__id
@@ -305,52 +361,65 @@ msgstr "ID"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_py3o_pdf_options__pdfa
+#, fuzzy
 msgid ""
 "If you enable this option, you will not be able to password-protect the "
 "document or apply other security settings."
 msgstr ""
+"Se activa esta opción, non poderá protexer o documento con contrasinal nin "
+"aplicar outras opcións de seguridade."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_py3o_server__url
+#, fuzzy
 msgid ""
 "If your Py3o Fusion server is on the same machine and runs on the default "
 "port, the URL is http://localhost:8765/form"
 msgstr ""
+"Se o seu servidor Py3o Fusion está na mesma máquina e se executa no porto "
+"predeterminado, a URL é: http://localhost:8765/form"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "Imaxe"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__image_compression
+#, fuzzy
 msgid "Image Compression"
-msgstr ""
+msgstr "Compresión de imaxes"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__image_jpeg_quality
+#, fuzzy
 msgid "Image JPEG Quality"
-msgstr ""
+msgstr "Calidade JPEG da imaxe"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__initial_page
+#, fuzzy
 msgid "Initial Page"
-msgstr ""
+msgstr "Páxina inicial"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Initial View"
-msgstr ""
+msgstr "Vista inicial"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__changes__1
+#, fuzzy
 msgid "Inserting, Deleting and Rotating Pages"
-msgstr ""
+msgstr "Inserir, eliminar e xirar páxinas"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_compression__jpeg
+#, fuzzy
 msgid "JPEG Compression"
-msgstr ""
+msgstr "Compresión JPEG"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__write_uid
@@ -366,289 +435,358 @@ msgstr "Última actualización en"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Links"
-msgstr ""
+msgstr "Ligazóns"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_ir_actions_report__py3o_is_local_fusion
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_report_pdf_form__py3o_is_local_fusion
+#, fuzzy
 msgid "Local Fusion"
-msgstr ""
+msgstr "Fusión local"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__image_compression__lossless
+#, fuzzy
 msgid "Lossless Compression"
-msgstr ""
+msgstr "Compresión sen perdas"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__printing__1
+#, fuzzy
 msgid "Low Resolution (150 dpi)"
-msgstr ""
+msgstr "Baixa resolución (150 dpi)"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__magnification
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Magnification"
-msgstr ""
+msgstr "Ampliación"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_ir_actions_report__py3o_is_local_fusion
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_report_pdf_form__py3o_is_local_fusion
+#, fuzzy
 msgid ""
 "Native formats will be processed without a server. You must use this mode if "
 "you call methods on your model into the template."
 msgstr ""
+"Os formatos de orixe procesaranse sen un servidor. Debe utilizar este modo "
+"se chama métodos do seu modelo no modelo."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__changes__0
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__printing__0
+#, fuzzy
 msgid "Not Permitted"
-msgstr ""
+msgstr "Non permitido"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__open_fullscreen
+#, fuzzy
 msgid "Open in Full Screen Mode"
-msgstr ""
+msgstr "Abrir en pantalla completa"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__cross_doc_link_action__2
+#, fuzzy
 msgid "Open with Internet Browser"
-msgstr ""
+msgstr "Abrir co navegador de Internet"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__cross_doc_link_action__1
+#, fuzzy
 msgid "Open with PDF Reader Application"
-msgstr ""
+msgstr "Abrir coa aplicación lectora de PDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__pdf_form_format__1
+#, fuzzy
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_ir_actions_report__pdf_options_id
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_server__pdf_options_id
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_report_pdf_form__pdf_options_id
+#, fuzzy
 msgid "PDF Options"
-msgstr ""
+msgstr "Opcións PDF"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_py3o_server__pdf_options_id
+#, fuzzy
 msgid ""
 "PDF options can be set per Py3o Server but also per report. If both are "
 "defined, the options on the report are used."
 msgstr ""
+"As opcións PDF poden definirse por servidor Py3o pero tamén por informe. Se "
+"se definen ambas, utilízanse as opcións do informe."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_ir_actions_report__pdf_options_id
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_report_pdf_form__pdf_options_id
+#, fuzzy
 msgid ""
 "PDF options can be set per report, but also per Py3o Server. If both are "
 "defined, the options on the report are used."
 msgstr ""
+"As opcións PDF pódense definir por informe, pero tamén por Py3o Server. Se "
+"se definen ambas, utilízanse as opcións do informe."
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__page_layout
+#, fuzzy
 msgid "Page Layout"
-msgstr ""
+msgstr "Deseño de páxina"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__initial_view__0
+#, fuzzy
 msgid "Page Only"
-msgstr ""
+msgstr "Só páxina"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__initial_view
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Panes"
-msgstr ""
+msgstr "Paneis"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__permission_password
+#, fuzzy
 msgid "Permission Password"
-msgstr ""
+msgstr "Contrasinal de permiso"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,help:report_py3o_fusion_server.field_py3o_pdf_options__zoom
+#, fuzzy
 msgid "Possible values: from 50 to 1600"
-msgstr ""
+msgstr "Valores posibles: de 50 a 1600"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__printing
+#, fuzzy
 msgid "Printing"
-msgstr ""
+msgstr "Imprimindo"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_server__url
+#, fuzzy
 msgid "Py3o Fusion Server URL"
-msgstr ""
+msgstr "URL do servidor Fusion Py3o"
 
 #. module: report_py3o_fusion_server
 #: model:ir.actions.act_window,name:report_py3o_fusion_server.py3o_pdf_options_action
 #: model:ir.ui.menu,name:report_py3o_fusion_server.py3o_pdf_options_menu
+#, fuzzy
 msgid "Py3o PDF Export Options"
-msgstr ""
+msgstr "Opcións de exportación de PDF de Py3o"
 
 #. module: report_py3o_fusion_server
 #: model:ir.actions.act_window,name:report_py3o_fusion_server.py3o_server_configuration_action
 #: model:ir.ui.menu,name:report_py3o_fusion_server.py3o_server_configuration_menu
+#, fuzzy
 msgid "Py3o Servers"
-msgstr ""
+msgstr "Servidores Py3o"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model,name:report_py3o_fusion_server.model_py3o_server
+#, fuzzy
 msgid "Py3o server"
-msgstr ""
+msgstr "Servidor Py3o"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__image_reduce_resolution
+#, fuzzy
 msgid "Reduce Image Resolution"
-msgstr ""
+msgstr "Reducir a resolución da imaxe"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model,name:report_py3o_fusion_server.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model,name:report_py3o_fusion_server.model_py3o_report
+#, fuzzy
 msgid "Report Py30"
-msgstr ""
+msgstr "Informe Py30"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__resize_windows_initial_page
+#, fuzzy
 msgid "Resize Windows to Initial Page"
-msgstr ""
+msgstr "Cambiar o tamaño das ventás á páxina inicial"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__restrict_permissions
+#, fuzzy
 msgid "Restrict Permissions"
-msgstr ""
+msgstr "Restrinxir permisos"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Security"
-msgstr ""
+msgstr "Seguridade"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__watermark
+#, fuzzy
 msgid "Sign With Watermark"
-msgstr ""
+msgstr "Sinatura con marca de auga"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__page_layout__1
+#, fuzzy
 msgid "Single Page"
-msgstr ""
+msgstr "Páxina única"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__pdf_form_format
+#, fuzzy
 msgid "Submit Format"
-msgstr ""
+msgstr "Enviar formato"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__tagged_pdf
+#, fuzzy
 msgid "Tagged PDF (add document structure)"
-msgstr ""
+msgstr "PDF etiquetado (engadir estrutura ao documento)"
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/py3o_pdf_options.py:0
+#, fuzzy
 msgid ""
 "The PDF/A option is not compatible with 'Cross-document Links' = 'Open with "
 "PDF Reader Application'."
 msgstr ""
+"A opción PDF/A non é compatible con 'Ligazóns entre documentos' = 'Abrir coa "
+"aplicación PDF Reader'."
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/py3o_pdf_options.py:0
+#, fuzzy
 msgid ""
 "The initial page parameter must be strictly positive (current value: %d)"
 msgstr ""
+"O parámetro inicial da páxina debe ser estritamente positivo (valor actual: "
+"%d)"
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/py3o_pdf_options.py:0
+#, fuzzy
 msgid ""
 "The parameter Image JPEG Quality must be between 1 %% and 100 %% (current "
 "value: %s %%)"
 msgstr ""
+"O parámetro Calidade JPEG imaxe debe estar comprendido entre 1 %% e 100 %% "
+"(valor actual: %s %%)"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid ""
 "The security settings are incompatible with the <b>PDF/A-1a</b> option in "
 "the <em>General</em> tab."
 msgstr ""
+"A configuración de seguridade é incompatible coa opción <b>PDF/A-1a</b> na "
+"pestana <em>General</em>."
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/py3o_pdf_options.py:0
+#, fuzzy
 msgid ""
 "The value of the zoom factor must be between 50 and 1600 (current value: %d)"
 msgstr ""
+"O valor do factor de zoom debe estar comprendido entre 50 e 1600 (valor "
+"actual: %d)"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__initial_view__2
+#, fuzzy
 msgid "Thumbnails and Page"
-msgstr ""
+msgstr "Miniaturas e páxina"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "User Interface"
-msgstr ""
+msgstr "Interfaz de usuario"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "User Interface Options"
-msgstr ""
+msgstr "Opcións da interface de usuario"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__open_bookmark_levels
+#, fuzzy
 msgid "Visible Bookmark Levels"
-msgstr ""
+msgstr "Niveis de marcadores visibles"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__watermark_text
+#, fuzzy
 msgid "WaterMark Text"
-msgstr ""
+msgstr "Texto da marca de auga"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Watermark"
-msgstr ""
+msgstr "Marca de auga"
 
 #. module: report_py3o_fusion_server
 #: model_terms:ir.ui.view,arch_db:report_py3o_fusion_server.py3o_pdf_options_form
+#, fuzzy
 msgid "Window Options"
-msgstr ""
+msgstr "Opcións de ventá"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__pdf_form_format__3
+#, fuzzy
 msgid "XML"
-msgstr ""
+msgstr "XML"
 
 #. module: report_py3o_fusion_server
 #. odoo-python
 #: code:addons/report_py3o_fusion_server/models/ir_actions_report.py:0
+#, fuzzy
 msgid ""
 "You can not use remote fusion without Fusion server. Please specify a Fusion "
 "Server"
 msgstr ""
+"Non pode utilizar a fusión remota sen un servidor de fusión. Especifique un "
+"servidor de fusión"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields.selection,name:report_py3o_fusion_server.selection__py3o_pdf_options__magnification__4
+#, fuzzy
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 #. module: report_py3o_fusion_server
 #: model:ir.model.fields,field_description:report_py3o_fusion_server.field_py3o_pdf_options__zoom
+#, fuzzy
 msgid "Zoom Factor"
-msgstr ""
+msgstr "Factor de ampliación"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Última modificación"
