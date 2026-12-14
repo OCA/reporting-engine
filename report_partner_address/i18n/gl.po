@@ -6,29 +6,37 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_partner_address
 #: model:ir.model.fields,field_description:report_partner_address.field_res_partner__address_details
 #: model:ir.model.fields,field_description:report_partner_address.field_res_users__address_details
+#, fuzzy
 msgid "Address Details"
-msgstr ""
+msgstr "Detalles do enderezo"
 
 #. module: report_partner_address
 #: model:ir.model,name:report_partner_address.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: report_partner_address
 #: model:ir.model.fields,help:report_partner_address.field_res_partner__address_details
 #: model:ir.model.fields,help:report_partner_address.field_res_users__address_details
+#, fuzzy
 msgid ""
 "Custom address format used in reports and portal pages. When set, this "
 "replaces the standard address format for external display."
 msgstr ""
+"Formato de enderezo personalizado usado nos informes e nas páxinas do "
+"portal. Cando se establece, substitúe o formato de enderezo estándar para a "
+"visualización externa."
