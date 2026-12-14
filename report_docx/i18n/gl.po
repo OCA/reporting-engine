@@ -6,18 +6,21 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid ", which in turn is used by <em>docxtpl</em>."
-msgstr ""
+msgstr ", que á súa vez é utilizado por <em>docxtpl</em>."
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
@@ -29,125 +32,149 @@ msgstr ""
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "Check out the existing demo report templates:"
-msgstr ""
+msgstr "Consulte os modelos de informe de demostración existentes:"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Checks if an html field is empty, ie "
 "<code>is_html_empty('&lt;p/&gt;')</code> returns <code>True</code>"
 msgstr ""
+"Comproba se un campo html está baleiro; por exemplo, <code>is_html_empty"
+"('&lt;p/&gt;')</code> devolve <code>True</code>"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_expression_test_code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Converts a number to a string, ie <code>num2words(42)</code> returns "
 "<code>&quot;fourty-two&quot;</code>"
 msgstr ""
+"Converte un número nunha cadea; por exemplo, <code>num2words(42)</code> "
+"devolve <code>&quot;fourty-two&quot;</code>"
 
 #. module: report_docx
 #: model:ir.model.fields.selection,name:report_docx.selection__ir_actions_report__report_type__docx
 #: model_terms:ir.ui.view,arch_db:report_docx.act_report_xml_view
+#, fuzzy
 msgid "DOCX"
-msgstr ""
+msgstr "DOCX"
 
 #. module: report_docx
 #: model:ir.actions.report,name:report_docx.report_ir_module_multi_mode_template
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "DOCX (one file)"
-msgstr ""
+msgstr "DOCX (un ficheiro)"
 
 #. module: report_docx
 #: model:ir.actions.report,name:report_docx.report_ir_module_multi_mode_zip
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "DOCX (zip if multiple)"
-msgstr ""
+msgstr "DOCX (zip se son varios)"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_expression_test_model_id
+#, fuzzy
 msgid "Docx Expression Test Model"
-msgstr ""
+msgstr "Modelo de proba de expresións Docx"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_help
+#, fuzzy
 msgid "Docx Help"
-msgstr ""
+msgstr "Axuda de Docx"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_template_filename
+#, fuzzy
 msgid "Docx Template Filename"
-msgstr ""
+msgstr "Nome do ficheiro do modelo Docx"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "Examples"
-msgstr ""
+msgstr "Exemplos"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.act_report_xml_view
+#, fuzzy
 msgid "Expression Tester"
-msgstr ""
+msgstr "Probador de expresións"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.act_report_xml_view
+#, fuzzy
 msgid "Expression, eg object.display_name"
-msgstr ""
+msgstr "Expresión, p. ex. object.display_name"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "For background information, read the documentation of"
-msgstr ""
+msgstr "Para máis información, consulte a documentación de"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Formats a date according to the current language, ie "
 "<code>format_date(object.create_date)</code>"
 msgstr ""
+"Formatea unha data segundo a lingua actual, é dicir, <code>format_date"
+"(object.create_date)</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Formats a date and time according to the current language, ie "
 "<code>format_datetime(object.create_date)</code>"
 msgstr ""
+"Formatea unha data e hora segundo a lingua actual, é dicir, <code>"
+"format_datetime(object.create_date)</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Formats a number as a time interval, ie <code>format_duration(1.5)</code> "
 "returns <code>01:30</code>"
 msgstr ""
+"Formatea un número como un intervalo de tempo, é dicir, <code>format_duration"
+"(1.5)</code> devolve <code>01:30</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Formats a time according to the current language, ie "
 "<code>format_time(object.create_date)</code>"
 msgstr ""
+"Formatea unha hora segundo a lingua actual, é dicir, <code>format_time"
+"(object.create_date)</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Formats an amount according to a currency, usually called like "
 "<code>format_amount(object.amount_field, "
@@ -155,186 +182,233 @@ msgid ""
 "the company currency by using "
 "<code>object.env.company.currency_id.format(42)</code>"
 msgstr ""
+"Formatea un importe segundo unha divisa; normalmente chámase así: <code>"
+"format_amount(object.amount_field, object.currency_id)</code>.<br/>Teña en "
+"conta que pode formatear calquera número segundo a divisa da empresa usando "
+"<code>object.env.company.currency_id.format(42)</code>"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "Further reading"
-msgstr ""
+msgstr "Máis información"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.act_report_xml_view
+#, fuzzy
 msgid "Help"
-msgstr ""
+msgstr "Axuda"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_multi_mode
+#, fuzzy
 msgid "Multi records"
-msgstr ""
+msgstr "Varios rexistros"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Python datetime module. Ie <code>datetime.datetime.now()</code> returns the "
 "current date"
 msgstr ""
+"Módulo datetime de Python. É dicir, <code>datetime.datetime.now()</code> "
+"devolve a data actual"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Python relativedelta module. Allows complex date computations like "
 "<code>datetime.date.today() + relativedelta(months=2, day=1) - "
 "relativedelta(days=1)</code> which returns the date of the last day of the "
 "next month"
 msgstr ""
+"Módulo relativedelta de Python. Permite cálculos de datas complexos como "
+"<code>datetime.date.today() + relativedelta(months=2, day=1) - relativedelta"
+"(days=1)</code>, que devolve a data do último día do mes seguinte"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_expression_test_record
+#, fuzzy
 msgid "Record"
-msgstr ""
+msgstr "Rexistro"
 
 #. module: report_docx
 #: model:ir.model,name:report_docx.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__report_type
+#, fuzzy
 msgid "Report Type"
-msgstr ""
+msgstr "Tipo de informe"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_expression_test_result
+#, fuzzy
 msgid "Result"
-msgstr ""
+msgstr "Resultado"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Returns the absolute value of a number"
-msgstr ""
+msgstr "Devolve o valor absoluto dun número"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Returns the maximum of the arguments passed. <code>max(0, 42, 41)</code> "
 "returns <code>42</code>"
 msgstr ""
+"Devolve o máximo dos argumentos pasados. <code>max(0, 42, 41)</code> devolve "
+"<code>42</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Returns the minimum of the arguments passed. <code>min(0, 42, 41)</code> "
 "returns <code>0</code>"
 msgstr ""
+"Devolve o mínimo dos argumentos pasados. <code>min(0, 42, 41)</code> devolve "
+"<code>0</code>"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Select a record and fill in an expression"
-msgstr ""
+msgstr "Seleccione un rexistro e complete unha expresión"
 
 #. module: report_docx
 #: model:ir.model.fields,help:report_docx.field_ir_actions_report__docx_multi_mode
+#, fuzzy
 msgid "Select the behavior when the user selected multiple records"
-msgstr ""
+msgstr "Seleccione o comportamento cando o usuario seleccionou varios rexistros"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Sums up the argument collection, ie "
 "<code>sum(docs.mapped('some_field'))</code> returns the sum of the values of"
 " <em>some_field</em>"
 msgstr ""
+"Suma a colección de argumentos, é dicir, <code>sum(docs.mapped('some_field'))"
+"</code> devolve a suma dos valores de <em>some_field</em>"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_template
 #: model:ir.model.fields.selection,name:report_docx.selection__ir_actions_report__docx_multi_mode__template
+#, fuzzy
 msgid "Template"
-msgstr ""
+msgstr "Modelo"
 
 #. module: report_docx
 #: model:ir.model.fields,field_description:report_docx.field_ir_actions_report__docx_expression_test_expression
+#, fuzzy
 msgid "Test expression"
-msgstr ""
+msgstr "Expresión de proba"
 
 #. module: report_docx
 #: model:ir.model.fields,help:report_docx.field_ir_actions_report__report_type
+#, fuzzy
 msgid ""
 "The type of the report that will be rendered, each one having its own "
 "rendering method. HTML means the report will be opened directly in your "
 "browser PDF means the report will be rendered using Wkhtmltopdf and "
 "downloaded by the user."
 msgstr ""
+"O tipo de informe que se renderizará, cada un co seu propio método de "
+"visualización. HTML indica que o informe se abrirá directamente no "
+"navegador; PDF indica que o informe se renderizará usando Wkhtmltopdf e "
+"despois será descargado polo usuario."
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid ""
 "Use variable <code>docs</code> to iterate through the records selected by "
 "the user. Most likely your template should contain something like:"
 msgstr ""
+"Use a variable <code>docs</code> para iterar polos rexistros seleccionados "
+"polo usuario. O máis probable é que o seu modelo conteña algo como:"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid ""
 "Use variable <code>object</code> (or <code>o</code> for brevity) in your "
 "expressions. If the user has selected multiple records, the template will be"
 " applied to each of them separately, and the resulting files will be "
 "delivered as a zip file."
 msgstr ""
+"Use a variable <code>object</code> (ou <code>o</code> para abreviar) nas "
+"súas expresións. Se o usuario seleccionou varios rexistros, o modelo "
+"aplicarase a cada un deles por separado e os ficheiros resultantes "
+"entregaranse como un ficheiro zip."
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "Variables and Functions"
-msgstr ""
+msgstr "Variables e funcións"
 
 #. module: report_docx
 #: model:ir.model.fields.selection,name:report_docx.selection__ir_actions_report__docx_multi_mode__zip
+#, fuzzy
 msgid "Zip file"
-msgstr ""
+msgstr "Ficheiro zip"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "docxtpl"
-msgstr ""
+msgstr "docxtpl"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "jinja2"
-msgstr ""
+msgstr "jinja2"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid "no explanation available"
-msgstr ""
+msgstr "non hai explicación dispoñible"
 
 #. module: report_docx
 #: model:ir.actions.report,print_report_name:report_docx.report_ir_module_multi_mode_template
 #: model:ir.actions.report,print_report_name:report_docx.report_ir_module_multi_mode_zip
+#, fuzzy
 msgid "object.name"
-msgstr ""
+msgstr "object.name"
 
 #. module: report_docx
 #. odoo-python
 #: code:addons/report_docx/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "template.docx"
-msgstr ""
+msgstr "template.docx"
 
 #. module: report_docx
 #: model_terms:ir.ui.view,arch_db:report_docx.template_help
+#, fuzzy
 msgid ""
 "which is the library used for templating docx files, and for even more "
 "background, read the documentation"
 msgstr ""
+"que é a biblioteca usada para crear modelos de ficheiros docx e, para máis "
+"información, lea a documentación"
