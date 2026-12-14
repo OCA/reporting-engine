@@ -9,19 +9,21 @@ msgstr ""
 "Project-Id-Version: Odoo Server 9.0c\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-02-23 18:00+0000\n"
-"PO-Revision-Date: 2018-02-23 18:00+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2016\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__active
@@ -31,34 +33,40 @@ msgstr "Activo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: kpi
 #: model:ir.actions.act_window,name:kpi.open_category_list
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi_category
+#, fuzzy
 msgid "Categories"
-msgstr ""
+msgstr "Categorías"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__category_id
@@ -68,15 +76,17 @@ msgstr "Categoría"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi_threshold_range__color
+#, fuzzy
 msgid "Choose your color"
-msgstr ""
+msgstr "Escolla a súa cor"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__color
 #: model:ir.model.fields,field_description:kpi.field_kpi_history__color
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__company_id
@@ -88,13 +98,15 @@ msgstr "Compañía"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_form
+#, fuzzy
 msgid "Computation"
-msgstr ""
+msgstr "Cálculo"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_form
+#, fuzzy
 msgid "Compute KPI Now"
-msgstr ""
+msgstr "Calcular KPI agora"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__create_uid
@@ -116,13 +128,15 @@ msgstr "Creado en"
 
 #. module: kpi
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi_dbsource
+#, fuzzy
 msgid "Data Sources"
-msgstr ""
+msgstr "Fontes de datos"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__periodicity_uom__day
+#, fuzzy
 msgid "Day"
-msgstr ""
+msgstr "Día"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__description
@@ -137,70 +151,83 @@ msgstr "Descrición"
 #: model:ir.model.fields,field_description:kpi.field_kpi_history__display_name
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold__display_name
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_form
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_range_form
+#, fuzzy
 msgid "Errors"
-msgstr ""
+msgstr "Erros"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_history__date
+#, fuzzy
 msgid "Execution Date"
-msgstr ""
+msgstr "Data de execución"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__dbsource_id
+#, fuzzy
 msgid "External DB Source"
-msgstr ""
+msgstr "Fonte de BD externa"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_dbsource_id
+#, fuzzy
 msgid "External DB Source Maximum"
-msgstr ""
+msgstr "Máximo da fonte de BD externa"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_dbsource_id
+#, fuzzy
 msgid "External DB Source Minimum"
-msgstr ""
+msgstr "Mínimo da fonte de BD externa"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__history_ids
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_form
+#, fuzzy
 msgid "History"
-msgstr ""
+msgstr "Historial"
 
 #. module: kpi
 #: model:ir.model,name:kpi.model_kpi_history
+#, fuzzy
 msgid "History of the KPI"
-msgstr ""
+msgstr "Historial do KPI"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__periodicity_uom__hour
+#, fuzzy
 msgid "Hour"
-msgstr ""
+msgstr "Hora"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__id
@@ -213,94 +240,111 @@ msgstr "ID"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: kpi
 #: model:ir.actions.act_window,name:kpi.open_kpi_list
 #: model:ir.model.fields,field_description:kpi.field_kpi_history__kpi_id
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_filter
+#, fuzzy
 msgid "KPI"
-msgstr ""
+msgstr "KPI"
 
 #. module: kpi
 #: model:ir.model,name:kpi.model_kpi_category
+#, fuzzy
 msgid "KPI Category"
-msgstr ""
+msgstr "Categoría de KPI"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__kpi_code
+#, fuzzy
 msgid "KPI Code"
-msgstr ""
+msgstr "Código do KPI"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_form
+#, fuzzy
 msgid "KPI Computation"
-msgstr ""
+msgstr "Cálculo do KPI"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__kpi_type
+#, fuzzy
 msgid "KPI Computation Type"
-msgstr ""
+msgstr "Tipo de cálculo do KPI"
 
 #. module: kpi
 #: model:ir.actions.act_window,name:kpi.open_kpi_dashboard
+#, fuzzy
 msgid "KPI Dashboard"
-msgstr ""
+msgstr "Panel de KPI"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_history_form
+#, fuzzy
 msgid "KPI History"
-msgstr ""
+msgstr "Historial do KPI"
 
 #. module: kpi
 #: model:ir.model,name:kpi.model_kpi_threshold
+#, fuzzy
 msgid "KPI Threshold"
-msgstr ""
+msgstr "Limiar do KPI"
 
 #. module: kpi
 #: model:ir.model,name:kpi.model_kpi_threshold_range
+#, fuzzy
 msgid "KPI Threshold Range"
-msgstr ""
+msgstr "Intervalo do limiar do KPI"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold__kpi_ids
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_form
+#, fuzzy
 msgid "KPIs"
-msgstr ""
+msgstr "KPIs"
 
 #. module: kpi
 #: model:ir.model,name:kpi.model_kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_form
+#, fuzzy
 msgid "Key Performance Indicator"
-msgstr ""
+msgstr "Indicador clave de rendemento"
 
 #. module: kpi
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi_kpi
 #: model:ir.ui.menu,name:kpi.menu_kpi_dasboard
+#, fuzzy
 msgid "Key Performance Indicators"
-msgstr ""
+msgstr "Indicadores clave de rendemento"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__write_uid
@@ -322,8 +366,9 @@ msgstr "Última actualización en"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__last_execution
+#, fuzzy
 msgid "Last execution"
-msgstr ""
+msgstr "Última execución"
 
 #. module: kpi
 #. odoo-python
@@ -334,28 +379,33 @@ msgstr ""
 
 #. module: kpi
 #: model:res.groups,name:kpi.group_kpi_manager
+#, fuzzy
 msgid "Manage KPI's"
-msgstr ""
+msgstr "Xestionar os KPI"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_type
+#, fuzzy
 msgid "Max Type"
-msgstr ""
+msgstr "Tipo máximo"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_range_form
+#, fuzzy
 msgid "Maximum"
-msgstr ""
+msgstr "Máximo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_code
+#, fuzzy
 msgid "Maximum Computation Code"
-msgstr ""
+msgstr "Código de cálculo máximo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_error
+#, fuzzy
 msgid "Maximum Error"
-msgstr ""
+msgstr "Erro máximo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_fixed_value
@@ -365,44 +415,52 @@ msgstr "Valor fixo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__max_value
+#, fuzzy
 msgid "Maximum Value"
-msgstr ""
+msgstr "Valor máximo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold__invalid_message
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__invalid_message
+#, fuzzy
 msgid "Message"
-msgstr ""
+msgstr "Mensaxe"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_type
+#, fuzzy
 msgid "Min Type"
-msgstr ""
+msgstr "Tipo mínimo"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_range_form
+#, fuzzy
 msgid "Minimum"
-msgstr ""
+msgstr "Mínimo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_code
+#, fuzzy
 msgid "Minimum Computation Code"
-msgstr ""
+msgstr "Código de cálculo mínimo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_error
+#, fuzzy
 msgid "Minimum Error"
-msgstr ""
+msgstr "Erro mínimo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_fixed_value
@@ -412,13 +470,15 @@ msgstr "Valor fixo"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__min_value
+#, fuzzy
 msgid "Minimum Value"
-msgstr ""
+msgstr "Valor mínimo"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__periodicity_uom__minute
+#, fuzzy
 msgid "Minute"
-msgstr ""
+msgstr "Minuto"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__periodicity_uom__month
@@ -427,8 +487,9 @@ msgstr "Mes"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__name
@@ -441,128 +502,160 @@ msgstr "Nome"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__next_execution_date
+#, fuzzy
 msgid "Next execution date"
-msgstr ""
+msgstr "Data da próxima execución"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_filter
+#, fuzzy
 msgid ""
 "Only active KPIs are computed by the scheduler based on the periodicity "
 "configuration."
 msgstr ""
+"O planificador só calcula os KPI activos segundo a configuración de "
+"periodicidade."
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__active
+#, fuzzy
 msgid ""
 "Only active KPIs will be updated by the scheduler based on the periodicity "
 "configuration."
 msgstr ""
+"O planificador só actualizará os KPI activos segundo a configuración de "
+"periodicidade."
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__periodicity
+#, fuzzy
 msgid "Periodicity"
-msgstr ""
+msgstr "Periodicidade"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__periodicity_uom
+#, fuzzy
 msgid "Periodicity UoM"
-msgstr ""
+msgstr "Unidade de medida da periodicidade"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__kpi_type__python
+#, fuzzy
 msgid "Python"
-msgstr ""
+msgstr "Python"
 
 #. module: kpi
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_range_form
+#, fuzzy
 msgid "Range"
-msgstr ""
+msgstr "Autonomía"
 
 #. module: kpi
 #: model:ir.actions.act_window,name:kpi.open_threshold_range_list
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold__range_ids
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi_range
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_form
+#, fuzzy
 msgid "Ranges"
-msgstr ""
+msgstr "Rangos"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__kpi_type__external
+#, fuzzy
 msgid "SQL - External DB"
-msgstr ""
+msgstr "SQL - BD externa"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__kpi_type__local
+#, fuzzy
 msgid "SQL - Local DB"
-msgstr ""
+msgstr "SQL - BD local"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__kpi_code
+#, fuzzy
 msgid "SQL code must return the result as 'value' (i.e. 'SELECT 5 AS value')."
 msgstr ""
+"O código SQL debe devolver o resultado como 'value' (é dicir, 'SELECT 5 AS "
+"value')."
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__threshold_id
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_form
+#, fuzzy
 msgid "Threshold"
-msgstr ""
+msgstr "Limiar"
 
 #. module: kpi
 #: model:ir.actions.act_window,name:kpi.open_threshold_list
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__threshold_ids
 #: model:ir.ui.menu,name:kpi.menu_configuration_kpi_threshold
 #: model_terms:ir.ui.view,arch_db:kpi.view_kpi_threshold_range_form
+#, fuzzy
 msgid "Thresholds"
-msgstr ""
+msgstr "Limiares"
 
 #. module: kpi
 #. odoo-python
@@ -573,19 +666,22 @@ msgstr ""
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: kpi
 #: model:ir.actions.server,name:kpi.ir_cron_kpi_action_ir_actions_server
+#, fuzzy
 msgid "Update KPI values"
-msgstr ""
+msgstr "Actualizar os valores dos KPI"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold__valid
 #: model:ir.model.fields,field_description:kpi.field_kpi_threshold_range__valid
+#, fuzzy
 msgid "Valid"
-msgstr ""
+msgstr "Válido"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__value
@@ -595,18 +691,21 @@ msgstr "Valor"
 
 #. module: kpi
 #: model:ir.model.fields,field_description:kpi.field_kpi__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: kpi
 #: model:ir.model.fields,help:kpi.field_kpi__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: kpi
 #: model:ir.model.fields.selection,name:kpi.selection__kpi__periodicity_uom__week
+#, fuzzy
 msgid "Week"
-msgstr ""
+msgstr "Semana"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Última modificación"
