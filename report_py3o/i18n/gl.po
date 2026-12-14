@@ -9,20 +9,22 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-16 08:52+0000\n"
-"PO-Revision-Date: 2018-01-16 08:52+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2017\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/ir_actions_report.py:0
+#, fuzzy
 msgid "(Native)"
-msgstr ""
+msgstr "(Nativo)"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_report__create_uid
@@ -39,30 +41,35 @@ msgstr "Creado en"
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_report__display_name
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_template__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__py3o_template_fallback
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__py3o_template_fallback
+#, fuzzy
 msgid "Fallback"
-msgstr ""
+msgstr "Alternativa"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Field 'Output Format' is required for Py3O report"
-msgstr ""
+msgstr "O campo 'Formato de saída' é necesario para o informe Py3O"
 
 #. module: report_py3o
 #: model_terms:ir.ui.view,arch_db:report_py3o.py3o_template_configuration_search_view
+#, fuzzy
 msgid "File Type"
-msgstr ""
+msgstr "Tipo de ficheiro"
 
 #. module: report_py3o
 #: model_terms:ir.ui.view,arch_db:report_py3o.py3o_template_configuration_search_view
+#, fuzzy
 msgid "Group By"
-msgstr ""
+msgstr "Agrupar por"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_report__id
@@ -73,36 +80,47 @@ msgstr "ID"
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__py3o_template_fallback
 #: model:ir.model.fields,help:report_py3o.field_report_pdf_form__py3o_template_fallback
+#, fuzzy
 msgid ""
 "If the user does not provide a template this will be used it should be a "
 "relative path to root of YOUR module or an absolute path on your server."
 msgstr ""
+"Se o usuario non proporciona un modelo, usarase este; debe ser unha ruta "
+"relativa á raíz do SEU módulo ou unha ruta absoluta no seu servidor."
 
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__py3o_multi_in_one
 #: model:ir.model.fields,help:report_py3o.field_report_pdf_form__py3o_multi_in_one
+#, fuzzy
 msgid ""
 "If you execute a report on several records, by default Odoo will generate a "
 "ZIP file that contains as many files as selected records. If you enable this "
 "option, Odoo will generate instead a single report for the selected records."
 msgstr ""
+"Se executa un informe sobre varios rexistros, de forma predeterminada Odoo "
+"xerará un ficheiro ZIP que contén tantos ficheiros como rexistros "
+"seleccionados. Se activa esta opción, Odoo xerará no seu lugar un único "
+"informe para os rexistros seleccionados."
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_report__ir_actions_report_id
+#, fuzzy
 msgid "Ir Actions Report"
-msgstr ""
+msgstr "Informe de accións Ir"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__is_py3o_native_format
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__is_py3o_native_format
+#, fuzzy
 msgid "Is Py3O Native Format"
-msgstr ""
+msgstr "É o formato nativo de Py3O"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__is_py3o_report_not_available
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__is_py3o_report_not_available
+#, fuzzy
 msgid "Is Py3O Report Not Available"
-msgstr ""
+msgstr "O informe Py3O non está dispoñible"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_report__write_uid
@@ -119,111 +137,133 @@ msgstr "??ltima actualizaci??n en"
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_template__py3o_template_data
 #: model_terms:ir.ui.view,arch_db:report_py3o.py3o_report_view
+#, fuzzy
 msgid "LibreOffice Template"
-msgstr ""
+msgstr "Modelo de LibreOffice"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_template__filetype
+#, fuzzy
 msgid "LibreOffice Template File Type"
-msgstr ""
+msgstr "Tipo de ficheiro do modelo de LibreOffice"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
+#, fuzzy
 msgid "Libreoffice runtime not available. Please contact your administrator."
 msgstr ""
+"A contorna de execución de LibreOffice non está dispoñible. Póñase en "
+"contacto co seu administrador."
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__module
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__module
+#, fuzzy
 msgid "Module"
-msgstr ""
+msgstr "Módulo"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__msg_py3o_report_not_available
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__msg_py3o_report_not_available
+#, fuzzy
 msgid "Msg Py3O Report Not Available"
-msgstr ""
+msgstr "Mensaxe: informe Py3O non dispoñible"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__py3o_multi_in_one
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__py3o_multi_in_one
+#, fuzzy
 msgid "Multiple Records in a Single Report"
-msgstr ""
+msgstr "Múltiples rexistros nun único informe"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_py3o_template__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
+#, fuzzy
 msgid "No template found. Aborting."
-msgstr ""
+msgstr "Non se atopou ningún modelo. Abortando."
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__odp
+#, fuzzy
 msgid "ODF Presentation"
-msgstr ""
+msgstr "Presentación ODF"
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__fodp
+#, fuzzy
 msgid "ODF Presentation (Flat)"
-msgstr ""
+msgstr "Presentación ODF (plana)"
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__ods
+#, fuzzy
 msgid "ODF Spreadsheet"
-msgstr ""
+msgstr "Folla de cálculo ODF"
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__fods
+#, fuzzy
 msgid "ODF Spreadsheet (Flat)"
-msgstr ""
+msgstr "Folla de cálculo ODF (plana)"
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__odt
+#, fuzzy
 msgid "ODF Text Document"
-msgstr ""
+msgstr "Documento de texto ODF"
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__py3o_template__filetype__fodt
+#, fuzzy
 msgid "ODF Text Document (Flat)"
-msgstr ""
+msgstr "Documento de texto ODF (plano)"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__py3o_filetype
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__py3o_filetype
+#, fuzzy
 msgid "Output Format"
-msgstr ""
+msgstr "Formato de saída"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__lo_bin_path
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__lo_bin_path
+#, fuzzy
 msgid "Path to the libreoffice runtime"
-msgstr ""
+msgstr "Ruta ao tempo de execución de LibreOffice"
 
 #. module: report_py3o
 #: model:ir.actions.report,name:report_py3o.res_users_report_py3o
+#, fuzzy
 msgid "Py3o Demo Report"
-msgstr ""
+msgstr "Informe de demostración Py3o"
 
 #. module: report_py3o
 #: model_terms:ir.ui.view,arch_db:report_py3o.act_report_xml_search_view
+#, fuzzy
 msgid "Py3o Reports"
-msgstr ""
+msgstr "Informes Py3o"
 
 #. module: report_py3o
 #: model:ir.actions.act_window,name:report_py3o.py3o_template_configuration_action
 #: model:ir.ui.menu,name:report_py3o.py3o_template_configuration_menu
+#, fuzzy
 msgid "Py3o Templates"
-msgstr ""
+msgstr "Modelos Py3o"
 
 #. module: report_py3o
 #: model:ir.model,name:report_py3o.model_py3o_template
+#, fuzzy
 msgid "Py3o template"
-msgstr ""
+msgstr "Modelo Py3o"
 
 #. module: report_py3o
 #: model:ir.model,name:report_py3o.model_ir_actions_report
@@ -233,8 +273,9 @@ msgstr "Informe"
 
 #. module: report_py3o
 #: model:ir.model,name:report_py3o.model_py3o_report
+#, fuzzy
 msgid "Report Py30"
-msgstr ""
+msgstr "Informe Py30"
 
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__report_type
@@ -246,18 +287,21 @@ msgstr "Informe"
 #. module: report_py3o
 #: model:ir.model.fields,field_description:report_py3o.field_ir_actions_report__py3o_template_id
 #: model:ir.model.fields,field_description:report_py3o.field_report_pdf_form__py3o_template_id
+#, fuzzy
 msgid "Template"
-msgstr ""
+msgstr "Modelo"
 
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__module
 #: model:ir.model.fields,help:report_py3o.field_report_pdf_form__module
+#, fuzzy
 msgid "The implementer module that provides this report"
-msgstr ""
+msgstr "O módulo implementador que proporciona este informe"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/ir_actions_report.py:0
+#, fuzzy
 msgid ""
 "The libreoffice runtime is required to genereate the py3o report '%s' but is "
 "not found into the bin path. You must install the libreoffice runtime on the "
@@ -265,46 +309,64 @@ msgid ""
 "can provide the full path to the runtime by setting the key "
 "'py3o.conversion_command' into the configuration parameters."
 msgstr ""
+"O tempo de execución de libreoffice é necesario para xerar o informe py3o "
+"'%s' pero non se atopa na ruta bin. Debe instalar o tempo de execución de "
+"libreoffice no servidor. Se o tempo de execución xa está instalado e Odoo "
+"non o atopa, pode fornecer a ruta completa ao tempo de execución "
+"establecendo a clave 'py3o.conversion_command' nos parámetros de "
+"configuración."
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
+#, fuzzy
 msgid "The py3o conversion command could not be executed: %s"
-msgstr ""
+msgstr "Non se puido executar a orde de conversión de py3o: %s"
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
+#, fuzzy
 msgid "The report could not be generated. Please contact your administrator."
-msgstr ""
+msgstr "Non se puido xerar o informe. Póñase en contacto co seu administrador."
 
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/py3o_report.py:0
+#, fuzzy
 msgid ""
 "The report could not be generated. The template may contain unsupported "
 "content. Please contact your administrator."
 msgstr ""
+"Non se puido xerar o informe. É posible que o modelo conteña contido non "
+"compatible. Póñase en contacto co seu administrador."
 
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__report_type
 #: model:ir.model.fields,help:report_py3o.field_report_pdf_form__report_type
+#, fuzzy
 msgid ""
 "The type of the report that will be rendered, each one having its own "
 "rendering method. HTML means the report will be opened directly in your "
 "browser PDF means the report will be rendered using Wkhtmltopdf and "
 "downloaded by the user."
 msgstr ""
+"O tipo de informe que se renderizará, cada un co seu propio método de "
+"visualización. HTML indica que o informe se abrirá directamente no "
+"navegador; PDF indica que o informe se renderizará usando Wkhtmltopdf e "
+"despois será descargado polo usuario."
 
 #. module: report_py3o
 #: model:ir.actions.report,print_report_name:report_py3o.res_users_report_py3o
+#, fuzzy
 msgid "object.name.replace(' ', '_') + '-demo.odt'"
-msgstr ""
+msgstr "object.name.replace(' ', '_') + \"-demo.odt\""
 
 #. module: report_py3o
 #: model:ir.model.fields.selection,name:report_py3o.selection__ir_actions_report__report_type__py3o
+#, fuzzy
 msgid "py3o"
-msgstr ""
+msgstr "py3o"
 
 #~ msgid "Last Modified on"
 #~ msgstr "??ltima modificaci??n"
