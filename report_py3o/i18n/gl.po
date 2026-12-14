@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-01-16 08:52+0000\n"
-"PO-Revision-Date: 2026-05-23 04:31+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_py3o
 #. odoo-python
@@ -262,7 +262,7 @@ msgstr "O módulo implementador que proporciona este informe"
 #. module: report_py3o
 #. odoo-python
 #: code:addons/report_py3o/models/ir_actions_report.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "The libreoffice runtime is required to genereate the py3o report '%s' but is "
 "not found into the bin path. You must install the libreoffice runtime on the "
@@ -270,11 +270,12 @@ msgid ""
 "can provide the full path to the runtime by setting the key 'py3o."
 "conversion_command' into the configuration parameters."
 msgstr ""
-"O programa libreoffice é necesario para xerar o informe py3ou '%s' pero non "
-"se atopa no roteiro bin. Debe instalar o runtime libreoffice no servidor. Se "
-"o runtime xa está instalado e non é atopado por Odoo, pode proporcionar o "
-"roteiro completo ao runtime establecendo a clave 'py3ou.conversion_command' "
-"nos parámetros de configuración."
+"O tempo de execución de libreoffice é necesario para xerar o informe py3o "
+"'%s' pero non se atopa na ruta bin. Debe instalar o tempo de execución de "
+"libreoffice no servidor. Se o tempo de execución xa está instalado e Odoo "
+"non o atopa, pode fornecer a ruta completa ao tempo de execución "
+"establecendo a clave 'py3o.conversion_command' nos parámetros de "
+"configuración."
 
 #. module: report_py3o
 #: model:ir.model.fields,help:report_py3o.field_ir_actions_report__report_type
