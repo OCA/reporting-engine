@@ -6,87 +6,110 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_csv
 #: model:ir.model,name:report_csv.model_report_report_csv_abstract
+#, fuzzy
 msgid "Abstract Model for CSV reports"
-msgstr ""
+msgstr "Modelo abstracto para informes CSV"
 
 #. module: report_csv
 #: model:ir.model.fields,field_description:report_csv.field_ir_actions_report__encode_error_handling
+#, fuzzy
 msgid "Encode Error Handling"
-msgstr ""
+msgstr "Tratamento de erros de codificación"
 
 #. module: report_csv
 #: model:ir.model.fields,field_description:report_csv.field_ir_actions_report__encoding
+#, fuzzy
 msgid "Encoding"
-msgstr ""
+msgstr "Codificación"
 
 #. module: report_csv
 #: model:ir.model.fields,help:report_csv.field_ir_actions_report__encoding
+#, fuzzy
 msgid "Encoding to be applied to the generated CSV file. e.g. cp932"
-msgstr ""
+msgstr "Codificación que se aplicará ao ficheiro CSV xerado. p. ex. cp932"
 
 #. module: report_csv
 #. odoo-python
 #: code:addons/report_csv/report/report_csv.py:0
+#, fuzzy
 msgid "Failed to encode the data with the encoding set in the report."
 msgstr ""
+"Non se puideron codificar os datos coa codificación establecida no informe."
 
 #. module: report_csv
 #: model:ir.model.fields,help:report_csv.field_ir_actions_report__encode_error_handling
+#, fuzzy
 msgid ""
 "If nothing is selected, CSV export will fail with an error message when "
 "there is a character that fail to be encoded."
 msgstr ""
+"Se non se selecciona nada, a exportación CSV fallará cunha mensaxe de erro "
+"cando haxa un carácter que non se poida codificar."
 
 #. module: report_csv
 #: model:ir.model.fields.selection,name:report_csv.selection__ir_actions_report__encode_error_handling__ignore
+#, fuzzy
 msgid "Ignore"
-msgstr ""
+msgstr "Ignorar"
 
 #. module: report_csv
 #: model:ir.actions.report,name:report_csv.partner_csv
+#, fuzzy
 msgid "Print to CSV"
-msgstr ""
+msgstr "Imprimir en CSV"
 
 #. module: report_csv
 #: model:ir.model.fields.selection,name:report_csv.selection__ir_actions_report__encode_error_handling__replace
+#, fuzzy
 msgid "Replace"
-msgstr ""
+msgstr "Substituír"
 
 #. module: report_csv
 #: model:ir.model,name:report_csv.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_csv
 #: model:ir.model,name:report_csv.model_report_report_csv_partner_csv
+#, fuzzy
 msgid "Report Partner to CSV"
-msgstr ""
+msgstr "Informe de contacto en CSV"
 
 #. module: report_csv
 #: model:ir.model.fields,field_description:report_csv.field_ir_actions_report__report_type
+#, fuzzy
 msgid "Report Type"
-msgstr ""
+msgstr "Tipo de informe"
 
 #. module: report_csv
 #: model:ir.model.fields,help:report_csv.field_ir_actions_report__report_type
+#, fuzzy
 msgid ""
 "The type of the report that will be rendered, each one having its own "
 "rendering method. HTML means the report will be opened directly in your "
 "browser PDF means the report will be rendered using Wkhtmltopdf and "
 "downloaded by the user."
 msgstr ""
+"O tipo de informe que se renderizará, cada un co seu propio método de "
+"visualización. HTML indica que o informe se abrirá directamente no "
+"navegador; PDF indica que o informe se renderizará usando Wkhtmltopdf e "
+"despois será descargado polo usuario."
 
 #. module: report_csv
 #: model:ir.model.fields.selection,name:report_csv.selection__ir_actions_report__report_type__csv
+#, fuzzy
 msgid "csv"
-msgstr ""
+msgstr "csv"
