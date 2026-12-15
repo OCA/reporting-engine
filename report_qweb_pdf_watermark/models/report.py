@@ -151,6 +151,12 @@ class Report(models.Model):
             )
             merge_page(pdf_watermark.getPage(0))
             merge_page(page)
+            # merging rebuilds the content stream without its FlateDecode filter
+            compress_content_streams = (
+                getattr(watermark_page, "compress_content_streams", None)
+                or watermark_page.compressContentStreams
+            )
+            compress_content_streams()
 
         pdf_content = BytesIO()
         pdf.write(pdf_content)
