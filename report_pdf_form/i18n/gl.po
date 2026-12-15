@@ -6,483 +6,611 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid ""
 "<code>env</code>: environment from the record on which the report is printed"
-msgstr ""
+msgstr "<code>env</code>: contorno do rexistro no que se imprime o informe"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid ""
 "<code>float_compare()</code>: utility function to compare floats based on a "
 "specific precision"
 msgstr ""
+"<code>float_compare()</code>: función de utilidade para comparar floats "
+"segundo unha precisión específica."
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid "<code>record</code>: record on which the report is printed"
-msgstr ""
+msgstr "<code>record</code>: rexistro no que se imprime o informe"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid ""
 "<code>time</code>, <code>datetime</code>, <code>dateutil</code>, "
 "<code>timezone</code>: useful Python libraries"
 msgstr ""
+"<code>time</code>, <code>datetime</code>, <code>dateutil</code>, <code>"
+"timezone</code>: bibliotecas útiles de Python"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__help
+#, fuzzy
 msgid "Action Description"
-msgstr ""
+msgstr "Descrición da acción"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__name
+#, fuzzy
 msgid "Action Name"
-msgstr ""
+msgstr "Nome da acción"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__type
+#, fuzzy
 msgid "Action Type"
-msgstr ""
+msgstr "Tipo de acción"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__binding_model_id
+#, fuzzy
 msgid "Binding Model"
-msgstr ""
+msgstr "Modelo de vinculación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__binding_type
+#, fuzzy
 msgid "Binding Type"
-msgstr ""
+msgstr "Tipo de vinculación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__binding_view_types
+#, fuzzy
 msgid "Binding View Types"
-msgstr ""
+msgstr "Tipos de vista de vinculación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__context
+#, fuzzy
 msgid "Context Value"
-msgstr ""
+msgstr "Valor de contexto"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__context
+#, fuzzy
 msgid ""
 "Context dictionary as Python expression, empty by default (Default: {})"
 msgstr ""
+"Dicionario que representa o contexto como unha expresión Python, baleiro de "
+"forma predeterminada (Predeterminado: {})."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__create_uid
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__create_uid
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__create_date
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__create_date
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__display_name
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__display_name
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form_field__odoo_field_value
+#, fuzzy
 msgid ""
 "Dot-separated path to field from the record, e.g. partner_id.name, or python"
 " code"
 msgstr ""
+"Ruta ao campo desde o rexistro separada por puntos, p. ex. partner_id.name, "
+"ou código python"
 
 #. module: report_pdf_form
 #: model:ir.model.fields.selection,name:report_pdf_form.selection__report_pdf_form_field__odoo_field_evaluation__dotted_path
+#, fuzzy
 msgid "Dotted field path"
-msgstr ""
+msgstr "Ruta do campo con puntos"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid ""
 "Dotted field path: Can be used to access atomic fields and go through "
 "Many2one relations with automatic formatting."
 msgstr ""
+"Ruta do campo con puntos: pódese usar para acceder a campos atómicos e "
+"percorrer relacións Many2one con formato automático."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__encode_error_handling
+#, fuzzy
 msgid "Encode Error Handling"
-msgstr ""
+msgstr "Tratamento de erros de codificación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__encoding
+#, fuzzy
 msgid "Encoding"
-msgstr ""
+msgstr "Codificación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__encoding
+#, fuzzy
 msgid "Encoding to be applied to the generated CSV file. e.g. cp932"
-msgstr ""
+msgstr "Codificación que se aplicará ao ficheiro CSV xerado. p. ex. cp932"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__text_encoding
+#, fuzzy
 msgid "Encoding to be applied to the generated Text file. e.g. cp932"
-msgstr ""
+msgstr "Codificación que se aplicará ao ficheiro de texto xerado. p. ex. cp932"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__xml_id
+#, fuzzy
 msgid "External ID"
-msgstr ""
+msgstr "ID externo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__footer_html
+#, fuzzy
 msgid "Extra Footer"
-msgstr ""
+msgstr "Pé de páxina extra"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__field_mapping_ids
+#, fuzzy
 msgid "Field Mapping"
-msgstr ""
+msgstr "Asignación de campos"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__field_variable_ids
+#, fuzzy
 msgid "Field Variable"
-msgstr ""
+msgstr "Variable de campo"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid "Field mapping"
-msgstr ""
+msgstr "Asignación de campos"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__domain
+#, fuzzy
 msgid "Filter domain"
-msgstr ""
+msgstr "Dominio do filtro"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__groups_id
+#, fuzzy
 msgid "Groups"
-msgstr ""
+msgstr "Grupos"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid "Help"
-msgstr ""
+msgstr "Axuda"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__id
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__id
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__attachment_use
+#, fuzzy
 msgid ""
 "If enabled, then the second time the user prints with same attachment name, "
 "it returns the previous report."
 msgstr ""
+"Se está seleccionado, a segunda vez que un usuario imprima un anexo co mesmo "
+"nome, mostrarase o informe anterior."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__encode_error_handling
+#, fuzzy
 msgid ""
 "If nothing is selected, CSV export will fail with an error message when "
 "there is a character that fail to be encoded."
 msgstr ""
+"Se non se selecciona nada, a exportación CSV fallará cunha mensaxe de erro "
+"cando haxa un carácter que non se poida codificar."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__text_encode_error_handling
+#, fuzzy
 msgid ""
 "If nothing is selected, text export will fail with an error message when "
 "there is a character that fail to be encoded."
 msgstr ""
+"Se non se selecciona nada, a exportación de texto fallará cunha mensaxe de "
+"erro cando haxa un carácter que non se poida codificar."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__multi
+#, fuzzy
 msgid ""
 "If set to true, the action will not be displayed on the right toolbar of a "
 "form view."
 msgstr ""
+"Se se marca como True, a acción non se mostrará na barra de ferramentas da "
+"dereita nunha vista de formulario."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__domain
+#, fuzzy
 msgid ""
 "If set, the action will only appear on records that matches the domain."
 msgstr ""
+"Se esta opción está activada, a acción só aparecerá nos rexistros que "
+"coincidan co dominio."
 
 #. module: report_pdf_form
 #. odoo-python
 #: code:addons/report_pdf_form/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Invalid evaluation for Odoo field"
-msgstr ""
+msgstr "Avaliación non válida para o campo de Odoo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__is_invoice_report
+#, fuzzy
 msgid "Invoice report"
-msgstr ""
+msgstr "Informe de facturación"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__write_uid
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__write_uid
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__write_date
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__write_date
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__line_ending
+#, fuzzy
 msgid "Line Ending"
-msgstr ""
+msgstr "Fin de liña"
 
 #. module: report_pdf_form
 #: model:ir.model,name:report_pdf_form.model_report_pdf_form_field
+#, fuzzy
 msgid "Mapping of Odoo field to PDF form field"
-msgstr ""
+msgstr "Asignación do campo de Odoo ao campo do formulario PDF"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__model_id
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__model
+#, fuzzy
 msgid "Model Name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: report_pdf_form
 #. odoo-python
 #: code:addons/report_pdf_form/models/ir_actions_report.py:0
+#, fuzzy
 msgid "No"
-msgstr ""
+msgstr "Non"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__odoo_field_evaluation
+#, fuzzy
 msgid "Odoo Field Evaluation"
-msgstr ""
+msgstr "Avaliación do campo de Odoo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__odoo_field_value
+#, fuzzy
 msgid "Odoo Field Value"
-msgstr ""
+msgstr "Valor do campo de Odoo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__multi
+#, fuzzy
 msgid "On Multiple Doc."
-msgstr ""
+msgstr "En varios documentos"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__help
+#, fuzzy
 msgid ""
 "Optional help text for the users with a description of the target view, such"
 " as its usage and purpose."
 msgstr ""
+"Texto de axuda opcional para os usuarios cunha descrición da vista de "
+"destino, como o seu uso e o seu propósito."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__pdf_field_name
+#, fuzzy
 msgid "PDF Form Field Name"
-msgstr ""
+msgstr "Nome do campo do formulario PDF"
 
 #. module: report_pdf_form
 #: model:ir.model,name:report_pdf_form.model_report_pdf_form
+#, fuzzy
 msgid "PDF Form Report Template"
-msgstr ""
+msgstr "Modelo de informe de formulario PDF"
 
 #. module: report_pdf_form
 #: model:ir.actions.act_window,name:report_pdf_form.report_pdf_form_action
 #: model:ir.ui.menu,name:report_pdf_form.report_pdf_form_menu
+#, fuzzy
 msgid "PDF Form Reports"
-msgstr ""
+msgstr "Informes de formulario PDF"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__paperformat_id
+#, fuzzy
 msgid "Paper Format"
-msgstr ""
+msgstr "Formato de papel"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__path
+#, fuzzy
 msgid "Path to show in the URL"
-msgstr ""
+msgstr "Ruta a mostrar na URL"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__print_report_name
+#, fuzzy
 msgid "Printed Report Name"
-msgstr ""
+msgstr "Nome do informe impreso"
 
 #. module: report_pdf_form
 #: model:ir.model.fields.selection,name:report_pdf_form.selection__report_pdf_form_field__odoo_field_evaluation__code
+#, fuzzy
 msgid "Python code"
-msgstr ""
+msgstr "Código Python"
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid ""
 "Python code: Can be used to acces what you cannot using the Dotted field "
 "path. Following variables can be used:"
 msgstr ""
+"Código Python: pódese usar para acceder ao que non se pode coa ruta do campo "
+"con puntos. Pódense usar as seguintes variables:"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__pdf_attachment_id
+#, fuzzy
 msgid "Related attachment"
-msgstr ""
+msgstr "Anexo relacionado"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__attachment_use
+#, fuzzy
 msgid "Reload from Attachment"
-msgstr ""
+msgstr "Volver cargar desde o anexo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields.selection,name:report_pdf_form.selection__report_pdf_form_field__odoo_field_evaluation__repeat_field
+#, fuzzy
 msgid "Repeat field"
-msgstr ""
+msgstr "Repetir campo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__report_id
+#, fuzzy
 msgid "Report"
-msgstr ""
+msgstr "Informe"
 
 #. module: report_pdf_form
 #: model:ir.model,name:report_pdf_form.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__report_file
+#, fuzzy
 msgid "Report File"
-msgstr ""
+msgstr "Ficheiro do informe"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_field__report_form_id
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form_variable__report_form_id
+#, fuzzy
 msgid "Report Form"
-msgstr ""
+msgstr "Formulario de informe"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__report_type
+#, fuzzy
 msgid "Report Type"
-msgstr ""
+msgstr "Tipo de informe"
 
 #. module: report_pdf_form
 #: model:ir.model,name:report_pdf_form.model_report_pdf_form_variable
+#, fuzzy
 msgid "Reusable variable to be evaluated in form fields code"
-msgstr ""
+msgstr "Variable reutilizable para avaliar no código dos campos do formulario"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__attachment
+#, fuzzy
 msgid "Save as Attachment Prefix"
-msgstr ""
+msgstr "Gardar como prefixo do ficheiro adxunto"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__line_ending
+#, fuzzy
 msgid ""
 "Select the type of line ending in case the report needs to be output with "
 "other line ending than 'LF'."
 msgstr ""
+"Seleccione o tipo de fin de liña no caso de que o informe teña que se xerar "
+"con outro fin de liña distinto de 'LF'."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__binding_model_id
+#, fuzzy
 msgid ""
 "Setting a value makes this action available in the sidebar for the given "
 "model."
 msgstr ""
+"Establecer un valor fai que esta acción estea dispoñible na barra lateral do "
+"modelo indicado."
 
 #. module: report_pdf_form
 #: model:ir.model.fields.selection,name:report_pdf_form.selection__report_pdf_form_field__odoo_field_evaluation__text
+#, fuzzy
 msgid "Static text"
-msgstr ""
+msgstr "Texto estático"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__report_name
+#, fuzzy
 msgid "Template Name"
-msgstr ""
+msgstr "Nome do modelo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__text_encode_error_handling
+#, fuzzy
 msgid "Text Encode Error Handling"
-msgstr ""
+msgstr "Xestión de erros de codificación do texto"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,field_description:report_pdf_form.field_report_pdf_form__text_encoding
+#, fuzzy
 msgid "Text Encoding"
-msgstr ""
+msgstr "Codificación do texto"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__report_file
+#, fuzzy
 msgid ""
 "The path to the main report file (depending on Report Type) or empty if the "
 "content is in another field"
 msgstr ""
+"A ruta ao ficheiro do informe principal (segundo o tipo de informe) ou "
+"baleira se o contido está noutro campo"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__report_type
+#, fuzzy
 msgid ""
 "The type of the report that will be rendered, each one having its own "
 "rendering method. HTML means the report will be opened directly in your "
 "browser PDF means the report will be rendered using Wkhtmltopdf and "
 "downloaded by the user."
 msgstr ""
+"O tipo de informe que se renderizará, cada un co seu propio método de "
+"visualización. HTML indica que o informe se abrirá directamente no "
+"navegador; PDF indica que o informe se renderizará usando Wkhtmltopdf e "
+"despois será descargado polo usuario."
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid "There are two ways to fetch value from the object:"
-msgstr ""
+msgstr "Hai dúas formas de obter o valor do obxecto:"
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__footer_html
+#, fuzzy
 msgid ""
 "This HTML will be displayed in the footer of this report.\n"
 "It's recommended to change Paper Format to a new one that fits correctly to this report by adjusting 'Bottom Margin (mm)' accordingly."
 msgstr ""
+"Este HTML mostrarase no pé de páxina deste informe.\n"
+"Recoméndase cambiar o formato de papel por un novo que encaixe correctamente "
+"con este informe axustando a «Marxe inferior (mm)» segundo corresponda."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__attachment
+#, fuzzy
 msgid ""
 "This is the filename of the attachment used to store the printing result. "
 "Keep empty to not save the printed reports. You can use a python expression "
 "with the object and time variables."
 msgstr ""
+"Este é o nome do ficheiro do anexo utilizado para almacenar o resultado da "
+"impresión. Déixeo baleiro para non gardar os informes impresos. Pode "
+"utilizar unha expresión python coas variables temporais do obxecto."
 
 #. module: report_pdf_form
 #: model:ir.model.fields,help:report_pdf_form.field_report_pdf_form__print_report_name
+#, fuzzy
 msgid ""
 "This is the filename of the report going to download. Keep empty to not "
 "change the report filename. You can use a python expression with the "
 "'object' and 'time' variables."
 msgstr ""
+"Este é o nome do ficheiro co informe que se vai descargar. Déixeo baleiro "
+"para non cambiar o nome do informe. Pode usar unha expresión de Python coas "
+"variables 'object' e 'time'."
 
 #. module: report_pdf_form
 #: model_terms:ir.ui.view,arch_db:report_pdf_form.report_pdf_form_form
+#, fuzzy
 msgid "Variables"
-msgstr ""
+msgstr "Variables"
 
 #. module: report_pdf_form
 #. odoo-python
 #: code:addons/report_pdf_form/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Yes"
-msgstr ""
+msgstr "Si"
