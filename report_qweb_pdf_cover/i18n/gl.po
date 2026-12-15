@@ -6,145 +6,178 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__back_cover_pdf
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__back_cover_pdf
+#, fuzzy
 msgid "Back Cover PDF"
-msgstr ""
+msgstr "Contraportada PDF"
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Failed to load back cover: %s"
-msgstr ""
+msgstr "Erro ao cargar a contraportada: %s"
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Failed to load front cover: %s"
-msgstr ""
+msgstr "Erro ao cargar a portada: %s"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__front_cover_pdf
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__front_cover_pdf
+#, fuzzy
 msgid "Front Cover PDF"
-msgstr ""
+msgstr "Portada PDF"
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "No usable back cover found."
-msgstr ""
+msgstr "Non se atopou ningunha contraportada usable."
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "No usable front cover found."
-msgstr ""
+msgstr "Non se atopou ningunha portada usable."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__back_cover_overlap
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__back_cover_overlap
+#, fuzzy
 msgid "Overlap Back Cover"
-msgstr ""
+msgstr "Superpoñer contraportada"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__front_cover_overlap
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__front_cover_overlap
+#, fuzzy
 msgid "Overlap Front Cover"
-msgstr ""
+msgstr "Superpoñer portada"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model,name:report_qweb_pdf_cover.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__back_cover_pdf
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__back_cover_pdf
+#, fuzzy
 msgid "Upload an PDF file to use as a back cover on this report."
-msgstr ""
+msgstr "Suba un ficheiro PDF para usar como contraportada neste informe."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__front_cover_pdf
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__front_cover_pdf
+#, fuzzy
 msgid "Upload an PDF file to use as a front cover on this report."
-msgstr ""
+msgstr "Suba un ficheiro PDF para usar como portada neste informe."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__use_back_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__use_back_cover
+#, fuzzy
 msgid "Use Back Cover"
-msgstr ""
+msgstr "Usar contraportada"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_ir_actions_report__use_front_cover
 #: model:ir.model.fields,field_description:report_qweb_pdf_cover.field_report_pdf_form__use_front_cover
+#, fuzzy
 msgid "Use Front Cover"
-msgstr ""
+msgstr "Usar portada"
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__use_back_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__use_back_cover
+#, fuzzy
 msgid "Use a back cover when rendering the PDF report."
-msgstr ""
+msgstr "Usar unha contraportada ao renderizar o informe PDF."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__use_front_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__use_front_cover
+#, fuzzy
 msgid "Use a front cover when rendering the PDF report."
-msgstr ""
+msgstr "Usar unha portada ao renderizar o informe PDF."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__back_cover_overlap
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__back_cover_overlap
+#, fuzzy
 msgid ""
 "When set, the back cover of the report will overlap with the contents of the"
 " last page of the report. This is useful to include some information of the "
 "report in the back cover."
 msgstr ""
+"Cando se establece, a contraportada do informe superporase co contido da "
+"última páxina do informe. Isto é útil para incluír algunha información do "
+"informe na contraportada."
 
 #. module: report_qweb_pdf_cover
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_ir_actions_report__front_cover_overlap
 #: model:ir.model.fields,help:report_qweb_pdf_cover.field_report_pdf_form__front_cover_overlap
+#, fuzzy
 msgid ""
 "When set, the front cover of the report will overlap with the contents of "
 "the first page of the report. This is useful to include some information of "
 "the report in the front cover."
 msgstr ""
+"Cando se establece, a portada do informe superporase co contido da primeira "
+"páxina do informe. Isto é útil para incluír algunha información do informe "
+"na portada."
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid ""
 "Your back cover PDF contains more than one page, all but the first one will "
 "be ignored."
 msgstr ""
+"A súa contraportada PDF contén máis dunha páxina; ignoraranse todas agás a "
+"primeira."
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Your back cover PDF does not contain any pages."
-msgstr ""
+msgstr "A súa contraportada PDF non contén ningunha páxina."
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid ""
 "Your front cover PDF contains more than one page, all but the first one will"
 " be ignored."
 msgstr ""
+"A súa portada PDF contén máis dunha páxina; ignoraranse todas agás a "
+"primeira."
 
 #. module: report_qweb_pdf_cover
 #. odoo-python
 #: code:addons/report_qweb_pdf_cover/models/ir_actions_report.py:0
+#, fuzzy
 msgid "Your front cover PDF does not contain any pages."
-msgstr ""
+msgstr "A súa portada PDF non contén ningunha páxina"
