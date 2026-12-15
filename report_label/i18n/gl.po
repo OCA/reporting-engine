@@ -6,301 +6,357 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Bottom (mm)"
-msgstr ""
+msgstr "Parte inferior (mm)"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.report_label_wizard_view_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__create_uid
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__create_uid
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__create_date
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__create_date
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__display_name
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__display_name
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__id
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__id
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_background_color
+#, fuzzy
 msgid "Label Background Color"
-msgstr ""
+msgstr "Cor de fondo da etiqueta"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_height
+#, fuzzy
 msgid "Label Height (mm)"
-msgstr ""
+msgstr "Altura da etiqueta (mm)"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Label Margin"
-msgstr ""
+msgstr "Marxe da etiqueta"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_margin_bottom
+#, fuzzy
 msgid "Label Margin Bottom (mm)"
-msgstr ""
+msgstr "Marxe inferior da etiqueta (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_margin_left
+#, fuzzy
 msgid "Label Margin Left (mm)"
-msgstr ""
+msgstr "Marxe esquerda da etiqueta (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_margin_right
+#, fuzzy
 msgid "Label Margin Right (mm)"
-msgstr ""
+msgstr "Marxe dereita da etiqueta (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_margin_top
+#, fuzzy
 msgid "Label Margin Top (mm)"
-msgstr ""
+msgstr "Marxe superior da etiqueta (mm)"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Label Padding"
-msgstr ""
+msgstr "Recheo das etiquetas"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_padding_bottom
+#, fuzzy
 msgid "Label Padding Bottom (mm)"
-msgstr ""
+msgstr "Parte inferior do recheo das etiquetas (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_padding_left
+#, fuzzy
 msgid "Label Padding Left (mm)"
-msgstr ""
+msgstr "Recheo da etiqueta á esquerda (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_padding_right
+#, fuzzy
 msgid "Label Padding Right (mm)"
-msgstr ""
+msgstr "Recheo da etiqueta á dereita (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_padding_top
+#, fuzzy
 msgid "Label Padding Top (mm)"
-msgstr ""
+msgstr "Recheo superior da etiqueta (mm)"
 
 #. module: report_label
 #: model:ir.model,name:report_label.model_report_paperformat_label
 #: model:ir.model.fields,field_description:report_label.field_ir_actions_server__label_paperformat_id
 #: model:ir.model.fields,field_description:report_label.field_ir_cron__label_paperformat_id
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__label_paperformat_id
+#, fuzzy
 msgid "Label Paper Format"
-msgstr ""
+msgstr "Formato de papel para a etiqueta"
 
 #. module: report_label
 #: model:ir.ui.menu,name:report_label.paperformat_label_menu
+#, fuzzy
 msgid "Label Paper Formats"
-msgstr ""
+msgstr "Formatos de papel para a etiqueta"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_ir_actions_server__label_template_view_id
 #: model:ir.model.fields,field_description:report_label.field_ir_cron__label_template_view_id
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__label_template_view_id
+#, fuzzy
 msgid "Label QWeb Template"
-msgstr ""
+msgstr "Modelo QWeb de etiqueta"
 
 #. module: report_label
 #: model:ir.actions.report,name:report_label.report_label
+#, fuzzy
 msgid "Label Report"
-msgstr ""
+msgstr "Informe sobre a etiqueta"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Label Settings"
-msgstr ""
+msgstr "Configuración da etiqueta"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__label_width
+#, fuzzy
 msgid "Label Width (mm)"
-msgstr ""
+msgstr "Anchura da etiqueta (mm)"
 
 #. module: report_label
 #: model:ir.actions.act_window,name:report_label.paperformat_label_action
+#, fuzzy
 msgid "Label paper format configuration"
-msgstr ""
+msgstr "Configuración do formato de papel da etiqueta"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__write_uid
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__write_uid
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__write_date
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__write_date
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Left (mm)"
-msgstr ""
+msgstr "Esquerda (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__line_ids
+#, fuzzy
 msgid "Lines"
-msgstr ""
+msgstr "Liñas"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__model_id
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: report_label
 #: model:ir.model.fields,help:report_label.field_report_label_wizard__offset
+#, fuzzy
 msgid "Number of labels to skip when printing"
-msgstr ""
+msgstr "Número de etiquetas que se deben omitir ao imprimir"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard__offset
+#, fuzzy
 msgid "Offset"
-msgstr ""
+msgstr "Desprazamento"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_paperformat_label__paperformat_id
+#, fuzzy
 msgid "Paper Format"
-msgstr ""
+msgstr "Formato de papel"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Paper format configuration"
-msgstr ""
+msgstr "Configuración do formato de papel"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.report_label_wizard_view_form
+#, fuzzy
 msgid "Print"
-msgstr ""
+msgstr "Imprimir"
 
 #. module: report_label
 #: model:ir.actions.server,name:report_label.actions_server_label_partner_address
+#, fuzzy
 msgid "Print Address Labels"
-msgstr ""
+msgstr "Imprimir etiquetas de enderezo"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.report_label_wizard_view_form
+#, fuzzy
 msgid "Print Labels"
-msgstr ""
+msgstr "Imprimir etiquetas"
 
 #. module: report_label
 #: model:ir.model.fields.selection,name:report_label.selection__ir_actions_server__state__report_label
+#, fuzzy
 msgid "Print self-adhesive labels"
-msgstr ""
+msgstr "Imprimir etiquetas autoadhesivas"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.report_label_wizard_view_form
+#, fuzzy
 msgid "Record"
-msgstr ""
+msgstr "Rexistro"
 
 #. module: report_label
 #: model:ir.model,name:report_label.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_label
 #: model:ir.model,name:report_label.model_report_label_wizard
+#, fuzzy
 msgid "Report Label Wizard"
-msgstr ""
+msgstr "Asistente para etiquetas de informes"
 
 #. module: report_label
 #: model:ir.model,name:report_label.model_report_label_wizard_line
+#, fuzzy
 msgid "Report Label Wizard Line"
-msgstr ""
+msgstr "Liña do asistente para etiquetas de informes"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__res_name
+#, fuzzy
 msgid "Res Name"
-msgstr ""
+msgstr "Nome do recurso"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__res_id
+#, fuzzy
 msgid "Resource ID"
-msgstr ""
+msgstr "ID do recurso"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Right (mm)"
-msgstr ""
+msgstr "Dereita (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: report_label
 #: model:ir.model,name:report_label.model_ir_actions_server
+#, fuzzy
 msgid "Server Action"
-msgstr ""
+msgstr "Acción de servidor"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.report_label_wizard_view_form
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "Axustes"
 
 #. module: report_label
 #: model:ir.model.fields,help:report_label.field_ir_actions_server__label_template_view_id
 #: model:ir.model.fields,help:report_label.field_ir_cron__label_template_view_id
+#, fuzzy
 msgid "The QWeb template key to render the labels"
-msgstr ""
+msgstr "A clave do modelo QWeb para representar as etiquetas"
 
 #. module: report_label
 #: model_terms:ir.ui.view,arch_db:report_label.view_paperformat_label_view_form
+#, fuzzy
 msgid "Top (mm)"
-msgstr ""
+msgstr "Superior (mm)"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_ir_actions_server__state
 #: model:ir.model.fields,field_description:report_label.field_ir_cron__state
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: report_label
 #: model:ir.model.fields,help:report_label.field_ir_actions_server__state
 #: model:ir.model.fields,help:report_label.field_ir_cron__state
+#, fuzzy
 msgid ""
 "Type of server action. The following values are available:\n"
 "- 'Update a Record': update the values of a record\n"
@@ -312,8 +368,22 @@ msgid ""
 "- 'Send Webhook Notification': send a POST request to an external system, also known as a Webhook\n"
 "- 'Execute Existing Actions': define an action that triggers several other server actions\n"
 msgstr ""
+"Tipo de acción de servidor. Os seguintes valores están dispoñibles:\n"
+"- 'Actualizar un rexistro': actualizar os valores dun rexistro\n"
+"- 'Crear actividade': crear unha actividade (Conversas)\n"
+"- 'Enviar correo electrónico': publicar unha mensaxe, unha nota ou enviar un "
+"correo electrónico (Conversas)\n"
+"- 'Enviar SMS': enviar SMS e rexistralos nos documentos (SMS)- 'Engadir ou "
+"retirar seguidores': engadir ou retirar seguidores dun rexistro (Conversas)\n"
+"- 'Crear rexistro': crear un novo rexistro con novos valores\n"
+"- 'Executar código': un bloque de código Python que se executará\n"
+"- 'Enviar notificación webhook': enviar unha solicitude POST a un sistema "
+"externo, tamén coñecido como Webhook\n"
+"- 'Executar accións existentes': definir unha acción que activa outras "
+"accións de servidor\n"
 
 #. module: report_label
 #: model:ir.model.fields,field_description:report_label.field_report_label_wizard_line__wizard_id
+#, fuzzy
 msgid "Wizard"
-msgstr ""
+msgstr "Asistente"
