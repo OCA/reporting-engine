@@ -6,187 +6,227 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: report_positioned_image
 #: model:ir.model,name:report_positioned_image.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid "Company Assignment"
-msgstr ""
+msgstr "Asignación de empresa"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_res_company__report_positioned_image_ids
+#, fuzzy
 msgid "Company Images"
-msgstr ""
+msgstr "Imaxes da empresa"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__first_page_only
+#, fuzzy
 msgid "First Page Only"
-msgstr ""
+msgstr "Só a primeira páxina"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__height
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_act_report_form_positioned_image
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_company_form_positioned_image
+#, fuzzy
 msgid "Height (mm)"
-msgstr ""
+msgstr "Altura (mm)"
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid "Height must be greater than zero."
-msgstr ""
+msgstr "A altura debe ser maior que cero."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,help:report_positioned_image.field_ir_actions_report__include_company_images
 #: model:ir.model.fields,help:report_positioned_image.field_report_pdf_form__include_company_images
+#, fuzzy
 msgid ""
 "If checked, company-level images will be shown in addition to report-"
 "specific images."
 msgstr ""
+"Se está marcado, amosaranse as imaxes da empresa ademais das imaxes "
+"específicas do informe."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__image
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "Imaxe"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_ir_actions_report__include_company_images
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_pdf_form__include_company_images
+#, fuzzy
 msgid "Include Company Images"
-msgstr ""
+msgstr "Incluír imaxes da empresa"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,help:report_positioned_image.field_report_positioned_image__company_id
+#, fuzzy
 msgid ""
 "Leave empty to apply to all companies. Set a specific company to restrict "
 "this image to that company only."
 msgstr ""
+"Deixe baleiro para aplicalo a todas as empresas. Estableza unha empresa "
+"específica para restrinxir esta imaxe só a esa empresa."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__pos_left
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_act_report_form_positioned_image
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_company_form_positioned_image
+#, fuzzy
 msgid "Left (mm)"
-msgstr ""
+msgstr "Esquerda (mm)"
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid "Left position must be a positive value."
-msgstr ""
+msgstr "A posición esquerda debe ser un valor positivo."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: report_positioned_image
 #: model:ir.model,name:report_positioned_image.model_ir_actions_report
+#, fuzzy
 msgid "Report Action"
-msgstr ""
+msgstr "Acción de informe"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_ir_actions_report__report_positioned_image_ids
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_pdf_form__report_positioned_image_ids
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_act_report_form_positioned_image
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_company_form_positioned_image
+#, fuzzy
 msgid "Report Images"
-msgstr ""
+msgstr "Imaxes do informe"
 
 #. module: report_positioned_image
 #: model:ir.model,name:report_positioned_image.model_report_positioned_image
+#, fuzzy
 msgid "Report Positioned Image"
-msgstr ""
+msgstr "Imaxe posicionada do informe"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__respect_image_ratio
+#, fuzzy
 msgid "Respect Image Ratio"
-msgstr ""
+msgstr "Respectar a proporción da imaxe"
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__pos_top
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_act_report_form_positioned_image
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_company_form_positioned_image
+#, fuzzy
 msgid "Top (mm)"
-msgstr ""
+msgstr "Superior (mm)"
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid "Top position must be a positive value."
-msgstr ""
+msgstr "A posición superior debe ser un valor positivo."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,help:report_positioned_image.field_report_positioned_image__respect_image_ratio
+#, fuzzy
 msgid ""
 "When enabled, changing width or height will automatically adjust the other "
 "dimension to maintain the original image aspect ratio."
 msgstr ""
+"Cando está activado, cambiar a largura ou a altura axustará automaticamente "
+"a outra dimensión para manter a proporción orixinal da imaxe."
 
 #. module: report_positioned_image
 #: model:ir.model.fields,field_description:report_positioned_image.field_report_positioned_image__width
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_act_report_form_positioned_image
 #: model_terms:ir.ui.view,arch_db:report_positioned_image.view_company_form_positioned_image
+#, fuzzy
 msgid "Width (mm)"
-msgstr ""
+msgstr "Largura (mm)"
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid "Width must be greater than zero."
-msgstr ""
+msgstr "A largura debe ser maior que cero."
 
 #. module: report_positioned_image
 #. odoo-python
 #: code:addons/report_positioned_image/models/report_positioned_image.py:0
+#, fuzzy
 msgid ""
 "You cannot assign this image to a different company. Please use the "
 "dedicated wizard to assign images to other companies."
 msgstr ""
+"Non pode asignar esta imaxe a unha empresa distinta. Use o asistente "
+"dedicado para asignar imaxes a outras empresas."
