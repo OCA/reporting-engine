@@ -2,10 +2,8 @@
 # @author: Florian da Costa
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
-import base64
-
 from odoo.exceptions import UserError
-from odoo.tests.common import TransactionCase, tagged
+from odoo.tests.common import TransactionCase, new_test_user, tagged
 
 
 @tagged("post_install", "-at_install")
@@ -31,7 +29,7 @@ class TestExportSqlQuery(TransactionCase):
             }
         )
         wizard.export_sql()
-        export = base64.b64decode(wizard.binary_file).decode("utf-8")
+        export = wizard.binary_file.content.decode("utf-8")
         self.assertEqual(export.split(";")[0], "name")
         self.assertTrue(len(export.split(";")) > 6)
 
@@ -142,5 +140,60 @@ class TestExportSqlQuery(TransactionCase):
             }
         )
         wizard.export_sql()
-        export = base64.b64decode(wizard.binary_file)
+        export = wizard.binary_file.content
         self.assertTrue(export)
+
+    def test_access_restricted_to_allowed_users_and_groups(self):
+        group_internal = self.env.ref("base.group_user")
+        user = new_test_user(
+            self.env,
+            login="sql_export_user",
+            groups="base.group_user,sql_request_abstract.group_sql_request_user",
+        )
+        by_user = self.sql_export_obj.create(
+            {
+                "name": "Allowed by user",
+                "query": "SELECT id FROM res_partner",
+                "user_ids": [(6, 0, user.ids)],
+                "group_ids": [(5, 0, 0)],
+            }
+        )
+        by_group = self.sql_export_obj.create(
+            {
+                "name": "Allowed by group",
+                "query": "SELECT id FROM res_partner",
+                "user_ids": [(5, 0, 0)],
+                "group_ids": [(6, 0, group_internal.ids)],
+            }
+        )
+        forbidden = self.sql_export_obj.create(
+            {
+                "name": "Not allowed",
+                "query": "SELECT id FROM res_partner",
+                "user_ids": [(5, 0, 0)],
+                "group_ids": [(6, 0, self.env.ref("base.group_system").ids)],
+            }
+        )
+        visible = self.sql_export_obj.with_user(user).search(
+            [("id", "in", (by_user | by_group | forbidden).ids)]
+        )
+        self.assertEqual(visible, by_user | by_group)
+
+    def test_sql_query_with_params_missing_value(self):
+        query = self.sql_export_obj.create(
+            {
+                "name": "Export Partners With Variable (Test)",
+                "query": "SELECT id FROM res_partner WHERE id <= %(Max ID)s",
+                "query_properties_definition": [
+                    {
+                        "name": "907ac618eccbab74",
+                        "type": "integer",
+                        "string": "Max ID",
+                    },
+                ],
+            }
+        )
+        query.write({"state": "sql_valid"})
+        wizard = self.wizard_obj.create({"sql_export_id": query.id})
+        with self.assertRaisesRegex(UserError, "Max ID"):
+            wizard.export_sql()
