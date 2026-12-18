@@ -2,6 +2,8 @@
 # Copyright 2018 ACSONE SA/NV
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 import logging
+from collections import OrderedDict
+from io import BytesIO
 
 from odoo import api, fields, models
 from odoo.exceptions import ValidationError
@@ -205,3 +207,27 @@ class IrActionsReport(models.Model):
                     if attachment_id:
                         save_in_attachment[record_id.id] = attachment_id
         return save_in_attachment
+
+    def _pre_render_qweb_pdf(self, report_ref, res_ids=None, data=None):
+        # We need to inherit this qweb-specific method because, in the abstract model
+        # account.move.send, in the method _prepare_invoice_pdf_report(), they call
+        # _pre_render_qweb_pdf() directly (this part of the code is unfortunately
+        # qweb-specific)
+        if isinstance(res_ids, int):
+            res_ids = [res_ids]
+        report = self._get_report(report_ref)
+        if report.report_type == "py3o":
+            collected_streams = OrderedDict()
+            report_format = False
+            for res_id in res_ids:
+                report_bin, report_format = (
+                    self.env["py3o.report"]
+                    .create({"ir_actions_report_id": report.id})
+                    .create_report([res_id], data)
+                )
+                collected_streams[res_id] = {
+                    "stream": BytesIO(report_bin),
+                    "attachment": None,
+                }
+            return (collected_streams, report_format)
+        return super()._pre_render_qweb_pdf(report_ref, res_ids=res_ids, data=data)
