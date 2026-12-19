@@ -1,11 +1,11 @@
 # Copyright 2019 Akretion
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl.html).
 
-import base64
 import logging
 from io import BytesIO
 
-from odoo import _, api, exceptions, fields, models
+from odoo import api, exceptions, fields, models
+from odoo.tools.binary import BinaryBytes
 
 _logger = logging.getLogger(__name__)
 
@@ -51,7 +51,7 @@ class SqlExport(models.Model):
         for export in self:
             if export.sheet_position < 1:
                 raise exceptions.ValidationError(
-                    _("The sheet position can't be less than 1.")
+                    self.env._("The sheet position can't be less than 1.")
                 )
 
     @api.constrains("row_position")
@@ -59,7 +59,7 @@ class SqlExport(models.Model):
         for export in self:
             if export.row_position < 1:
                 raise exceptions.ValidationError(
-                    _("The row position can't be less than 1.")
+                    self.env._("The row position can't be less than 1.")
                 )
 
     @api.constrains("col_position")
@@ -67,7 +67,7 @@ class SqlExport(models.Model):
         for export in self:
             if export.col_position < 1:
                 raise exceptions.ValidationError(
-                    _("The column position can't be less than 1.")
+                    self.env._("The column position can't be less than 1.")
                 )
 
     def _get_file_extension(self):
@@ -84,19 +84,17 @@ class SqlExport(models.Model):
         )
         # Case we insert data in an existing excel file.
         if self.attachment_id:
-            datas = self.attachment_id.datas
-            infile = BytesIO()
-            infile.write(base64.b64decode(datas))
-            infile.seek(0)
+            infile = self.attachment_id.raw.open()
             wb = openpyxl.load_workbook(filename=infile)
             sheets = wb.worksheets
             try:
                 ws = sheets[self.sheet_position - 1]
             except IndexError as err:
                 raise exceptions.ValidationError(
-                    _(
+                    self.env._(
                         "The Excel Template file contains less than %s sheets "
-                        "Please, adjust the Sheet Position parameter."
+                        "Please, adjust the Sheet Position parameter.",
+                        self.sheet_position,
                     )
                 ) from err
             row_position = self.row_position or 1
@@ -113,9 +111,6 @@ class SqlExport(models.Model):
                 if isinstance(val, dict):
                     val = str(val)
                 ws.cell(row=index, column=col).value = val
-        output = BytesIO()
-        wb.save(output)
-        output.getvalue()
-        output_datas = base64.b64encode(output.getvalue())
-        output.close()
-        return output_datas
+        with BytesIO() as output:
+            wb.save(output)
+            return BinaryBytes(output.getvalue())

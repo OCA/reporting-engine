@@ -2,10 +2,10 @@
 # @author: Florian da Costa
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
-import base64
 import logging
 from io import BytesIO
 
+from odoo.exceptions import ValidationError
 from odoo.tests.common import TransactionCase
 
 _logger = logging.getLogger(__name__)
@@ -24,9 +24,7 @@ class TestExportSqlQueryExcel(TransactionCase):
 
     def get_workbook_from_query(self, wizard):
         wizard.export_sql()
-        decoded_data = base64.b64decode(wizard.binary_file)
-        xlsx_file = BytesIO(decoded_data)
-        return openpyxl.load_workbook(xlsx_file)
+        return openpyxl.load_workbook(wizard.binary_file.open())
 
     def test_excel_file_generation(self):
         test_query = "SELECT 'testcol1' as firstcol, 2 as second_col"
@@ -73,7 +71,7 @@ class TestExportSqlQueryExcel(TransactionCase):
         # template in the sql query
         attachmnent_vals = {
             "name": "template xlsx sql export Res Partner",
-            "datas": base64.b64encode(data),
+            "raw": data,
         }
         attachment = self.env["ir.attachment"].create(attachmnent_vals)
 
@@ -110,3 +108,7 @@ class TestExportSqlQueryExcel(TransactionCase):
         ws2 = sheets[1]
         self.assertEqual(ws2.cell(row=1, column=1).value, "Partner Id")
         self.assertTrue(ws2.cell(row=2, column=1).value)
+
+        query.sheet_position = 3
+        with self.assertRaisesRegex(ValidationError, "less than 3 sheets"):
+            wizard.export_sql()
