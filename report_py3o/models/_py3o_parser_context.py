@@ -6,6 +6,8 @@ import logging
 import time
 from base64 import b64decode
 
+import markupsafe
+
 from odoo.tools import mail, misc
 
 logger = logging.getLogger(__name__)
@@ -17,6 +19,10 @@ except ImportError:
 
 
 def format_multiline_value(value):
+    if isinstance(value, markupsafe.Markup):
+        # Html field: html.escape() leaves a Markup unescaped, and its tags
+        # are not valid in the document, so print its text
+        value = mail.html2plaintext(value)
     if value:
         return Markup(
             html.escape(value)

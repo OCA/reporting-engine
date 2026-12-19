@@ -13,6 +13,7 @@ from contextlib import contextmanager
 from importlib.resources import as_file, files
 from unittest import mock
 
+import markupsafe
 from PyPDF2 import PdfFileWriter
 
 try:
@@ -228,6 +229,12 @@ class TestReportPy3o(TransactionCase):
             Markup("&lt;&gt;<text:line-break/>&amp;test;"),
             format_multiline_value("<>\n&test;"),
         )
+        # Html field values are printed as their text
+        self.assertEqual(
+            Markup("a &amp; b<text:line-break/>c\xa0d"),
+            format_multiline_value(markupsafe.Markup("<p>a &amp; b<br>c&nbsp;d</p>")),
+        )
+        self.assertEqual("", format_multiline_value(markupsafe.Markup("<p><br></p>")))
 
     def test_py3o_report_availability(self):
         # This test could fails if libreoffice is not available on the server
