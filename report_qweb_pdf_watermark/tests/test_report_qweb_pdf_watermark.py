@@ -1,9 +1,13 @@
 # © 2016 Therp BV <http://therp.nl>
 # Copyright 2023 Onestein - Anjeel Haria
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
+from io import BytesIO
+
 from PIL import Image
 
 from odoo.tests.common import HttpCase
+
+from ..models.report import PdfReader
 
 
 class TestReportQwebPdfWatermark(HttpCase):
@@ -46,6 +50,19 @@ class TestReportQwebPdfWatermark(HttpCase):
             )
         )
         self.assertEqual(pdf.count(b"/Subtype /Image"), number)
+        self._test_content_streams_compressed(pdf)
+
+    def _test_content_streams_compressed(self, pdf):
+        """Merging a watermark must not leave the page content uncompressed."""
+        for page in PdfReader(BytesIO(pdf)).pages:
+            contents = page.get("/Contents")
+            if hasattr(contents, "get_object"):
+                contents = contents.get_object()
+            self.assertIsNotNone(contents, "page without any content stream")
+            for stream in contents if isinstance(contents, list) else [contents]:
+                if hasattr(stream, "get_object"):
+                    stream = stream.get_object()
+                self.assertIn("/FlateDecode", str(stream.get("/Filter")))
 
     def test_pdf_has_usable_pages(self):
         # test 0
