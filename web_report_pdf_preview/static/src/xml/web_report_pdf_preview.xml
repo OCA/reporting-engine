@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2026 Binhex <https://www.binhex.cloud>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<templates xml:space="preserve">
+    <t t-name="web_report_pdf_preview.ReportPdfPreviewDialog">
+        <Dialog title="props.title" size="'xl'">
+            <iframe
+                class="o_web_report_pdf_preview_iframe w-100 border-0"
+                t-att-src="viewerUrl"
+                t-on-load="onIframeLoad"
+            />
+            <t t-set-slot="footer">
+                <button class="btn btn-primary" t-on-click="onClickOpenInNewTab">
+                    Open in new tab
+                </button>
+                <button class="btn btn-secondary" t-on-click="props.close">
+                    Close
+                </button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
