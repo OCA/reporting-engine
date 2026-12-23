@@ -570,7 +570,7 @@ class BiSQLView(models.Model):
             ):
                 self._log_execute(
                     SQL("CREATE INDEX {index_name} ON {view_name} ({name});").format(
-                        index_name=SQL(sql_field.index_name),
+                        index_name=Identifier(sql_field.index_name),
                         view_name=Identifier(sql_view.view_name),
                         name=Identifier(sql_field.name),
                     )
@@ -704,7 +704,10 @@ class BiSQLView(models.Model):
 
     def _refresh_materialized_view(self):
         for sql_view in self.filtered(lambda x: x.is_materialized):
-            req = f"REFRESH {sql_view.materialized_text} VIEW {sql_view.view_name}"
+            req = SQL("REFRESH {materialized_text} VIEW {view_name}").format(
+                materialized_text=SQL(sql_view.materialized_text),
+                view_name=Identifier(sql_view.view_name),
+            )
             self._log_execute(req)
             sql_view._refresh_size()
             if sql_view.action_id:
