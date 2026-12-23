@@ -1,4 +1,3 @@
-/** @odoo-module **/
 /* Copyright 2026 Binhex <https://www.binhex.cloud>
  * License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). */
 
@@ -7,12 +6,13 @@ import {Component} from "@odoo/owl";
 import {Dialog} from "@web/core/dialog/dialog";
 import {_t} from "@web/core/l10n/translation";
 import {browser} from "@web/core/browser/browser";
+import {rpc} from "@web/core/network/rpc";
+import {user} from "@web/core/user";
 import {registry} from "@web/core/registry";
 
-// Same selectors as hidePDFJSButtons (@web/libs/pdfjs), which also hides
+// Keep mobile printing available, unlike hidePDFJSButtons (@web/core/utils/pdfjs), which also hides
 // Print and Download on mobile devices.
-const PDFJS_HIDDEN_BUTTONS_STYLE = `button#secondaryOpenFile.secondaryToolbarButton, button#openFile.toolbarButton,
-a#secondaryViewBookmark.secondaryToolbarButton, a#viewBookmark.toolbarButton {
+const PDFJS_HIDDEN_BUTTONS_STYLE = `#secondaryOpenFile, #viewBookmark, #viewBookmarkSeparator {
 display: none !important;
 }`;
 
@@ -48,7 +48,7 @@ export class ReportPdfPreviewDialog extends Component {
 // Fetch the PDF of the report action, or return null when the server answers
 // with anything else, so that the core download shows the error.
 async function fetchReportPdf(action, env) {
-    const context = {...env.services.user.context, ...action.context};
+    const context = {...user.context, ...action.context};
     const url = new URL(getReportUrl(action, "pdf"), browser.location.origin);
     url.searchParams.set("context", JSON.stringify(context));
     env.services.ui.block();
@@ -68,9 +68,7 @@ export async function pdfPreviewHandler(action, options, env) {
     if (action.report_type !== "qweb-pdf" || !action.pdf_preview) {
         return false;
     }
-    downloadReport.wkhtmltopdfStatusProm ||= env.services.rpc(
-        "/report/check_wkhtmltopdf"
-    );
+    downloadReport.wkhtmltopdfStatusProm ||= rpc("/report/check_wkhtmltopdf");
     const status = await downloadReport.wkhtmltopdfStatusProm;
     if (!["ok", "upgrade"].includes(status)) {
         return false;
@@ -86,17 +84,6 @@ export async function pdfPreviewHandler(action, options, env) {
             ),
             {sticky: true, title: _t("Report")}
         );
-    }
-    // The wizard is closed before the preview opens: the dialog service
-    // pops the last dialog of its stack when any of them is removed.
-    const {onClose} = options;
-    if (action.close_on_report_download) {
-        await env.services.action.doAction(
-            {type: "ir.actions.act_window_close"},
-            {onClose}
-        );
-    } else if (onClose) {
-        onClose();
     }
     const pdfUrl = URL.createObjectURL(pdf);
     env.services.dialog.add(

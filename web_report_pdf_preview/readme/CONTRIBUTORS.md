@@ -1,2 +1,4 @@
 - [Binhex](https://www.binhex.cloud):
   - Edilio Escalona Almira <e.escalona@binhex.cloud>
+- [ACSONE SA/NV](https://www.acsone.eu):
+  - Souheil Bejaoui <souheil.bejaoui@acsone.eu>

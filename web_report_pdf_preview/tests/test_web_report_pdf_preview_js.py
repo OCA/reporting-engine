@@ -8,8 +8,9 @@ from odoo.tests import HttpCase, tagged
 class TestWebReportPdfPreviewJs(HttpCase):
     def test_js_unit_tests(self):
         self.browser_js(
-            "/web/tests?filter=web_report_pdf_preview",
+            "/web/tests?headless&preset=desktop&filter=web_report_pdf_preview",
             "",
             login="admin",
-            timeout=1800,
+            timeout=180,
+            success_signal="[HOOT] Test suite succeeded",
         )
