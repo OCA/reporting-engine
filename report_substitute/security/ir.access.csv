@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_action_report_substitution_rule_user,action.report.substitution.rule user access,ir.actions.report.substitution.rule,base.group_everyone,r,
+access_action_report_substitution_rule_manager,action.report.substitution.rule manager access,ir.actions.report.substitution.rule,base.group_system,crud,
