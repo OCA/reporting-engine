@@ -1,10 +1,8 @@
 import {Dialog} from "@web/core/dialog/dialog";
 import {download} from "@web/core/network/download";
 import {registry} from "@web/core/registry";
-import {useRef} from "@odoo/owl";
+import {Component, signal, t, useProps} from "@odoo/owl";
 import {user} from "@web/core/user";
-
-const {Component} = owl;
 
 function buildReportUrl(action, type, userContext) {
     let url = `/report/${type}/${action.report_name}`;
@@ -55,11 +53,20 @@ async function download_function(action, options, env) {
 }
 
 class EncryptDialog extends Component {
+    static template = "report_qweb_encrypt.EncryptDialogBody";
+    static components = {Dialog};
+    props = useProps({
+        action: t.object(),
+        options: t.object(),
+        env: t.object(),
+        close: t.function(),
+    });
+
     setup() {
-        this.passwordRef = useRef("password");
+        this.passwordRef = signal.ref();
     }
     onClick() {
-        const password = this.passwordRef.el?.value || false;
+        const password = this.passwordRef()?.value || false;
         const action = {
             ...this.props.action,
             context: {
@@ -70,9 +77,6 @@ class EncryptDialog extends Component {
         return download_function(action, this.props.options, this.props.env);
     }
 }
-
-EncryptDialog.components = {Dialog};
-EncryptDialog.template = "report_qweb_encrypt.EncryptDialogBody";
 
 registry
     .category("ir.actions.report handlers")
