@@ -3,15 +3,18 @@
 {
     "name": "Report Positioned Image",
     "summary": "Add positioned images to PDF reports.",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "category": "Reporting",
     "author": "Quartile, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/reporting-engine",
     "license": "AGPL-3",
-    "depends": ["web", "report_qweb_element_page_visibility"],
+    "depends": [
+        "web",
+        "base_report_wkhtmltox",
+        "report_qweb_element_page_visibility",
+    ],
     "data": [
-        "security/ir.model.access.csv",
-        "security/report_positioned_image_security.xml",
+        "security/ir.access.csv",
         "views/report_positioned_image_views.xml",
         "views/res_company_views.xml",
         "views/ir_actions_report_views.xml",

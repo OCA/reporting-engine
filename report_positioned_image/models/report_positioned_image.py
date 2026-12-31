@@ -1,9 +1,6 @@
 # Copyright 2026 Quartile (https://www.quartile.co)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
-import base64
-from io import BytesIO
-
 from PIL import Image
 
 from odoo import api, fields, models
@@ -58,9 +55,9 @@ class ReportPositionedImage(models.Model):
         if not self.image:
             return None
         try:
-            img = Image.open(BytesIO(base64.b64decode(self.image)))
+            img = Image.open(self.image.open())
             return img.width / img.height
-        except Exception:
+        except OSError:
             return None
 
     @api.onchange("image")

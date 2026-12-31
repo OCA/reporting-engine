@@ -84,11 +84,11 @@ class IrActionsReport(models.Model):
             if img.image
         ]
 
-    def _prepare_html(self, html, report_model=False):
+    def _prepare_wkhtmltopdf_html(self, html, report_model=False):
         image_configs = self._get_positioned_image_configs()
         if not image_configs:
-            return super()._prepare_html(html, report_model=report_model)
-        result = super()._prepare_html(html, report_model=report_model)
+            return super()._prepare_wkhtmltopdf_html(html, report_model=report_model)
+        result = super()._prepare_wkhtmltopdf_html(html, report_model=report_model)
         if not isinstance(result, tuple):
             return result
         bodies, res_ids, header, footer, specific_paperformat_args = result

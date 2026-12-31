@@ -1,15 +1,25 @@
 # Copyright 2026 Quartile (https://www.quartile.co)
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
+import base64
+from io import BytesIO
+from unittest.mock import patch
+
 from markupsafe import Markup
+from PIL import Image
 
 from odoo import Command
 from odoo.exceptions import ValidationError
+from odoo.tests import Form
+from odoo.tools.binary import BinaryBytes
 
 from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestReportPositionedImage(BaseCommon):
+    # The tests create companies and reports
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -24,9 +34,11 @@ class TestReportPositionedImage(BaseCommon):
             }
         )
         # Create a simple 1x1 transparent PNG for testing (base64-encoded)
-        cls.test_image = (
-            b"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhg"
-            b"GAWjR9awAAAABJRU5ErkJggg=="
+        cls.test_image = BinaryBytes(
+            base64.b64decode(
+                "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhg"
+                "GAWjR9awAAAABJRU5ErkJggg=="
+            )
         )
         cls.image_a = cls.env["report.positioned.image"].create(
             {
@@ -273,3 +285,79 @@ class TestReportPositionedImage(BaseCommon):
         result = image_no_context._onchange_company_id()
         self.assertIsNone(result)
         self.assertEqual(image_no_context.company_id, self.company_b)
+
+    def test_images_are_added_to_the_pdf_header(self):
+        self.report.report_positioned_image_ids = self.global_image
+        html = '<html><main><div class="article">Body</div></main></html>'
+        header = self.report._prepare_wkhtmltopdf_html(html)[2]
+        self.assertIn("data:image/png;base64,", header)
+        self.report.report_positioned_image_ids = False
+        header = self.report._prepare_wkhtmltopdf_html(html)[2]
+        self.assertNotIn("data:image/", header)
+
+    def test_image_ratio_is_kept(self):
+        stream = BytesIO()
+        Image.new("RGB", (20, 10)).save(stream, "PNG")
+        with Form(self.env["report.positioned.image"]) as form:
+            form.name = "Wide Image"
+            form.image = base64.b64encode(stream.getvalue()).decode()
+            self.assertEqual((form.width, form.height), (50.0, 25.0))
+            form.width = 80.0
+            self.assertEqual(form.height, 40.0)
+            form.height = 10.0
+            self.assertEqual(form.width, 20.0)
+            form.respect_image_ratio = False
+            form.width = 30.0
+            self.assertEqual(form.height, 10.0)
+
+    def test_validation_position_and_width(self):
+        for values in ({"pos_top": -1.0}, {"pos_left": -1.0}, {"width": 0.0}):
+            with self.assertRaises(ValidationError):
+                self.image_a.write(values)
+
+    def test_onchange_without_a_readable_image(self):
+        image = self.env["report.positioned.image"].new(
+            {"name": "No picture", "width": 10.0, "height": 10.0}
+        )
+        image._onchange_image()
+        image._onchange_width()
+        image.image = BinaryBytes(b"not an image")
+        image._onchange_image()
+        image._onchange_width()
+        image._onchange_height()
+        image.with_context(from_height_onchange=True)._onchange_width()
+        image.with_context(from_width_onchange=True)._onchange_height()
+        self.assertEqual((image.width, image.height), (10.0, 10.0))
+
+    def test_html_is_added_to_any_header(self):
+        added = Markup("<div>image</div>")
+        report = self.report
+        self.assertEqual(
+            report._insert_html_into_header(Markup("<body>text"), added),
+            Markup("<body><div>image</div>text"),
+        )
+        self.assertEqual(
+            report._insert_html_into_header(Markup("text"), added),
+            Markup("text<div>image</div>"),
+        )
+        self.assertEqual(report._build_image_html([{"image": False}]), "")
+
+    def test_nothing_is_added_without_the_report_layout(self):
+        self.report.report_positioned_image_ids = self.global_image
+        with patch.object(type(self.report), "_get_layout", return_value=None):
+            self.assertEqual(self.report._prepare_wkhtmltopdf_html("<main/>"), {})
+
+    def test_report_company_follows_the_record(self):
+        partner = self.env["res.partner"].create(
+            {"name": "Partner B", "company_id": self.company_b.id}
+        )
+        self.assertEqual(self.report._get_report_company(partner.ids), self.company_b)
+        self.assertEqual(self.report._get_report_company([]), self.env.company)
+        self.report.model = "res.lang"
+        self.assertEqual(self.report._get_report_company([1]), self.env.company)
+
+    def test_report_still_renders(self):
+        content = self.env["ir.actions.report"]._render_qweb_pdf(
+            "web.action_report_externalpreview", self.company_a.ids
+        )[0]
+        self.assertTrue(content)
